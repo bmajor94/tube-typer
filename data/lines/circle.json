@@ -28,7 +28,13 @@
       "lat": 51.516581,
       "lon": -0.175689,
       "zone": "1",
-      "landmark": null
+      "landmark": {
+        "id": "paddington-station",
+        "title": "Paddington Station",
+        "blurb": "Brunel's iron shed, and a bear from darkest Peru.",
+        "art": "/art/landmarks/paddington-station.png",
+        "priority": 2
+      }
     },
     {
       "id": "bayswater",
@@ -185,7 +191,13 @@
       "lat": 51.5107,
       "lon": -0.085969,
       "zone": "1",
-      "landmark": null
+      "landmark": {
+        "id": "monument-great-fire",
+        "title": "The Monument",
+        "blurb": "202 feet from the bakery where the Great Fire started.",
+        "art": "/art/landmarks/monument-great-fire.png",
+        "priority": 2
+      }
     },
     {
       "id": "tower-hill",
@@ -194,7 +206,13 @@
       "lat": 51.509971,
       "lon": -0.076546,
       "zone": "1",
-      "landmark": null
+      "landmark": {
+        "id": "tower-bridge",
+        "title": "Tower Bridge",
+        "blurb": "The bascules still lift about 800 times a year.",
+        "art": "/art/landmarks/tower-bridge.png",
+        "priority": 1
+      }
     },
     {
       "id": "aldgate",
@@ -212,7 +230,13 @@
       "lat": 51.517372,
       "lon": -0.083182,
       "zone": "1",
-      "landmark": null
+      "landmark": {
+        "id": "the-gherkin",
+        "title": "30 St Mary Axe (The Gherkin)",
+        "blurb": "The glass pickle of the City skyline.",
+        "art": "/art/landmarks/the-gherkin.png",
+        "priority": 1
+      }
     },
     {
       "id": "moorgate",
@@ -253,7 +277,13 @@
       "lat": 51.530663,
       "lon": -0.123194,
       "zone": "1",
-      "landmark": null
+      "landmark": {
+        "id": "st-pancras",
+        "title": "St Pancras Clock Tower",
+        "blurb": "Gilbert Scott's red-brick Gothic front, saved from demolition by a poet.",
+        "art": "/art/landmarks/st-pancras.png",
+        "priority": 1
+      }
     },
     {
       "id": "euston-square",

@@ -140,7 +140,13 @@
       "lat": 51.517372,
       "lon": -0.083182,
       "zone": "1",
-      "landmark": null
+      "landmark": {
+        "id": "the-gherkin",
+        "title": "30 St Mary Axe (The Gherkin)",
+        "blurb": "The glass pickle of the City skyline.",
+        "art": "/art/landmarks/the-gherkin.png",
+        "priority": 1
+      }
     },
     {
       "id": "bank",
@@ -158,7 +164,13 @@
       "lat": 51.514936,
       "lon": -0.097567,
       "zone": "1",
-      "landmark": null
+      "landmark": {
+        "id": "st-pauls-cathedral",
+        "title": "St Paul's Cathedral",
+        "blurb": "Wren's dome, which outlasted the Blitz.",
+        "art": "/art/landmarks/st-pauls-cathedral.png",
+        "priority": 1
+      }
     },
     {
       "id": "chancery-lane",
@@ -187,7 +199,13 @@
       "lat": 51.516426,
       "lon": -0.13041,
       "zone": "1",
-      "landmark": null
+      "landmark": {
+        "id": "british-museum",
+        "title": "The British Museum",
+        "blurb": "Greek revival portico, eight million objects behind it.",
+        "art": "/art/landmarks/british-museum.png",
+        "priority": 2
+      }
     },
     {
       "id": "oxford-circus",

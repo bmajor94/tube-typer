@@ -56,9 +56,12 @@
 
 **완료 기준:** 트위터/레딧에 결과를 공유하면 카드가 예쁘게 뜸
 
-**남은 것:** 랜드마크가 Jubilee(11개)에 몰려 있다. Central·Victoria·Northern 은
-1개뿐이라 "지나가는 풍경"이 성립하지 않는다. St Paul's·Tower Bridge·King's Cross 등
-`lib/render/landmarks.ts` 에 벡터를 더 채우는 게 다음 노선들의 체감 품질을 좌우한다.
+- [x] 랜드마크 벡터 11 → 22개. 모든 노선이 최소 3개를 갖는다
+      (St Pancras·Gherkin·St Paul's·Tower Bridge·Piccadilly Circus·Heathrow·
+      British Museum·Camden·Monument·SIS·Paddington).
+      환승역에 붙이는 한 장이 가장 많은 노선을 살린다 — St Pancras 한 장이 6개 노선,
+      Gherkin 한 장이 5개 노선을 덮는다.
+      확인은 `/dev/landmarks` 컨택트 시트에서 한다 (개발 전용, 실제 렌더러 사용).
 
 ---
 

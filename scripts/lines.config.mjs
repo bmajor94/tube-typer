@@ -180,7 +180,11 @@ const L = (id, title, blurb, priority) => ({
   priority,
 });
 
-/** 역 slug → 랜드마크. 여러 노선이 같은 역을 지나면 양쪽 모두에 붙는다. */
+/**
+ * 역 slug → 랜드마크. 여러 노선이 같은 역을 지나면 양쪽 모두에 붙는다.
+ * King's Cross(6개 노선)·Liverpool Street(5개)처럼 환승역에 붙이는 한 장이
+ * 가장 많은 노선을 한 번에 살린다.
+ */
 export const LANDMARKS = {
   "wembley-park": L("wembley-stadium", "Wembley Stadium", "The arch of the national stadium, visible across north-west London.", 1),
   "st-johns-wood": L("abbey-road", "Abbey Road Crossing", "The most photographed zebra crossing in the world.", 3),
@@ -195,4 +199,72 @@ export const LANDMARKS = {
   "canary-wharf": L("one-canada-square", "One Canada Square", "The pyramid-topped tower of the Docklands skyline.", 1),
   "north-greenwich": L("the-o2", "The O2", "The Millennium Dome and its twelve yellow masts.", 1),
   "stratford": L("arcelormittal-orbit", "ArcelorMittal Orbit", "The red spiral of the Olympic Park.", 2),
+
+  /* Phase 2 이후 추가 — 랜드마크가 Jubilee 에만 몰려 있던 걸 푸는 배치 */
+  "kings-cross-st-pancras": L(
+    "st-pancras",
+    "St Pancras Clock Tower",
+    "Gilbert Scott's red-brick Gothic front, saved from demolition by a poet.",
+    1,
+  ),
+  "liverpool-street": L(
+    "the-gherkin",
+    "30 St Mary Axe (The Gherkin)",
+    "The glass pickle of the City skyline.",
+    1,
+  ),
+  "st-pauls": L(
+    "st-pauls-cathedral",
+    "St Paul's Cathedral",
+    "Wren's dome, which outlasted the Blitz.",
+    1,
+  ),
+  "tower-hill": L(
+    "tower-bridge",
+    "Tower Bridge",
+    "The bascules still lift about 800 times a year.",
+    1,
+  ),
+  "piccadilly-circus": L(
+    "piccadilly-circus",
+    "Piccadilly Circus",
+    "Eros above the fountain, neon behind him.",
+    1,
+  ),
+  "heathrow-terminals-2-3": L(
+    "heathrow",
+    "Heathrow Airport",
+    "The end of the line, and the start of everything else.",
+    2,
+  ),
+  "tottenham-court-road": L(
+    "british-museum",
+    "The British Museum",
+    "Greek revival portico, eight million objects behind it.",
+    2,
+  ),
+  "camden-town": L(
+    "camden-market",
+    "Camden Market",
+    "Canal-side arches, awnings, and everything for sale.",
+    2,
+  ),
+  "monument": L(
+    "monument-great-fire",
+    "The Monument",
+    "202 feet from the bakery where the Great Fire started.",
+    2,
+  ),
+  "vauxhall": L(
+    "sis-building",
+    "The SIS Building",
+    "MI6's ziggurat on the Thames — blown up on film more than once.",
+    3,
+  ),
+  "paddington": L(
+    "paddington-station",
+    "Paddington Station",
+    "Brunel's iron shed, and a bear from darkest Peru.",
+    2,
+  ),
 };

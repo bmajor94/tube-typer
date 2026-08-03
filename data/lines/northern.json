@@ -107,7 +107,13 @@
       "lat": 51.539292,
       "lon": -0.14274,
       "zone": "2",
-      "landmark": null
+      "landmark": {
+        "id": "camden-market",
+        "title": "Camden Market",
+        "blurb": "Canal-side arches, awnings, and everything for sale.",
+        "art": "/art/landmarks/camden-market.png",
+        "priority": 2
+      }
     },
     {
       "id": "euston",
@@ -130,7 +136,13 @@
       "lat": 51.530663,
       "lon": -0.123194,
       "zone": "1",
-      "landmark": null
+      "landmark": {
+        "id": "st-pancras",
+        "title": "St Pancras Clock Tower",
+        "blurb": "Gilbert Scott's red-brick Gothic front, saved from demolition by a poet.",
+        "art": "/art/landmarks/st-pancras.png",
+        "priority": 1
+      }
     },
     {
       "id": "angel",

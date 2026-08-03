@@ -188,7 +188,13 @@
       "lat": 51.509971,
       "lon": -0.076546,
       "zone": "1",
-      "landmark": null
+      "landmark": {
+        "id": "tower-bridge",
+        "title": "Tower Bridge",
+        "blurb": "The bascules still lift about 800 times a year.",
+        "art": "/art/landmarks/tower-bridge.png",
+        "priority": 1
+      }
     },
     {
       "id": "monument",
@@ -197,7 +203,13 @@
       "lat": 51.5107,
       "lon": -0.085969,
       "zone": "1",
-      "landmark": null
+      "landmark": {
+        "id": "monument-great-fire",
+        "title": "The Monument",
+        "blurb": "202 feet from the bakery where the Great Fire started.",
+        "art": "/art/landmarks/monument-great-fire.png",
+        "priority": 2
+      }
     },
     {
       "id": "cannon-street",

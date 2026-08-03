@@ -76,7 +76,13 @@
       "lat": 51.530663,
       "lon": -0.123194,
       "zone": "1",
-      "landmark": null
+      "landmark": {
+        "id": "st-pancras",
+        "title": "St Pancras Clock Tower",
+        "blurb": "Gilbert Scott's red-brick Gothic front, saved from demolition by a poet.",
+        "art": "/art/landmarks/st-pancras.png",
+        "priority": 1
+      }
     },
     {
       "id": "euston",
@@ -147,7 +153,13 @@
       "lat": 51.485743,
       "lon": -0.124204,
       "zone": "1+2",
-      "landmark": null
+      "landmark": {
+        "id": "sis-building",
+        "title": "The SIS Building",
+        "blurb": "MI6's ziggurat on the Thames — blown up on film more than once.",
+        "art": "/art/landmarks/sis-building.png",
+        "priority": 3
+      }
     },
     {
       "id": "stockwell",

@@ -130,7 +130,13 @@
       "lat": 51.530663,
       "lon": -0.123194,
       "zone": "1",
-      "landmark": null
+      "landmark": {
+        "id": "st-pancras",
+        "title": "St Pancras Clock Tower",
+        "blurb": "Gilbert Scott's red-brick Gothic front, saved from demolition by a poet.",
+        "art": "/art/landmarks/st-pancras.png",
+        "priority": 1
+      }
     },
     {
       "id": "russell-square",
@@ -175,7 +181,13 @@
       "lat": 51.51005,
       "lon": -0.133798,
       "zone": "1",
-      "landmark": null
+      "landmark": {
+        "id": "piccadilly-circus",
+        "title": "Piccadilly Circus",
+        "blurb": "Eros above the fountain, neon behind him.",
+        "art": "/art/landmarks/piccadilly-circus.png",
+        "priority": 1
+      }
     },
     {
       "id": "green-park",
@@ -358,7 +370,13 @@
       "lat": 51.471235,
       "lon": -0.452265,
       "zone": "6",
-      "landmark": null
+      "landmark": {
+        "id": "heathrow",
+        "title": "Heathrow Airport",
+        "blurb": "The end of the line, and the start of everything else.",
+        "art": "/art/landmarks/heathrow.png",
+        "priority": 2
+      }
     },
     {
       "id": "heathrow-terminal-5",

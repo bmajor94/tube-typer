@@ -33,7 +33,13 @@
       "lat": 51.471987,
       "lon": -0.454788,
       "zone": "6",
-      "landmark": null
+      "landmark": {
+        "id": "heathrow",
+        "title": "Heathrow Airport",
+        "blurb": "The end of the line, and the start of everything else.",
+        "art": "/art/landmarks/heathrow.png",
+        "priority": 2
+      }
     },
     {
       "id": "hayes-harlington",
@@ -98,7 +104,13 @@
       "lat": 51.516449,
       "lon": -0.177107,
       "zone": "1",
-      "landmark": null
+      "landmark": {
+        "id": "paddington-station",
+        "title": "Paddington Station",
+        "blurb": "Brunel's iron shed, and a bear from darkest Peru.",
+        "art": "/art/landmarks/paddington-station.png",
+        "priority": 2
+      }
     },
     {
       "id": "bond-street",
@@ -118,7 +130,13 @@
       "lat": 51.515698,
       "lon": -0.13044,
       "zone": "1",
-      "landmark": null
+      "landmark": {
+        "id": "british-museum",
+        "title": "The British Museum",
+        "blurb": "Greek revival portico, eight million objects behind it.",
+        "art": "/art/landmarks/british-museum.png",
+        "priority": 2
+      }
     },
     {
       "id": "farringdon",
@@ -136,7 +154,13 @@
       "lat": 51.518381,
       "lon": -0.081092,
       "zone": "1",
-      "landmark": null
+      "landmark": {
+        "id": "the-gherkin",
+        "title": "30 St Mary Axe (The Gherkin)",
+        "blurb": "The glass pickle of the City skyline.",
+        "art": "/art/landmarks/the-gherkin.png",
+        "priority": 1
+      }
     },
     {
       "id": "whitechapel",

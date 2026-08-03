@@ -136,7 +136,13 @@
       "lat": 51.516581,
       "lon": -0.175689,
       "zone": "1",
-      "landmark": null
+      "landmark": {
+        "id": "paddington-station",
+        "title": "Paddington Station",
+        "blurb": "Brunel's iron shed, and a bear from darkest Peru.",
+        "art": "/art/landmarks/paddington-station.png",
+        "priority": 2
+      }
     },
     {
       "id": "edgware-road",
@@ -196,7 +202,13 @@
       "lat": 51.51005,
       "lon": -0.133798,
       "zone": "1",
-      "landmark": null
+      "landmark": {
+        "id": "piccadilly-circus",
+        "title": "Piccadilly Circus",
+        "blurb": "Eros above the fountain, neon behind him.",
+        "art": "/art/landmarks/piccadilly-circus.png",
+        "priority": 1
+      }
     },
     {
       "id": "charing-cross",
