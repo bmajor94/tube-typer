@@ -88,14 +88,16 @@ for (const file of files) {
       err(`${at}: 좌표가 TfL 망 범위 밖입니다 (${st.lat}, ${st.lon})`);
     }
 
-    // 정규화 충돌 검사 — 서로 다른 두 역이 같은 입력으로 매칭되면 치명적
+    // 정규화 충돌 검사 — **서로 다른** 두 역이 같은 입력으로 매칭되면 치명적이다.
+    // 같은 역을 두 번 지나는 건(Circle 의 Paddington) 충돌이 아니라 실제 운행이므로
+    // id 가 아니라 표시 이름으로 비교한다.
     for (const form of [st.name, ...(st.aliases ?? [])]) {
       const n = normalize(form);
       if (!n) { err(`${at}: 정규화 결과가 빈 문자열 ("${form}")`); continue; }
-      if (normalized.has(n) && normalized.get(n) !== st.id) {
+      if (normalized.has(n) && normalized.get(n) !== st.name) {
         err(`${at}: 정규화 충돌 "${n}" — "${normalized.get(n)}" 와 겹침`);
       }
-      normalized.set(n, st.id);
+      normalized.set(n, st.name);
     }
 
     // 별칭 커버리지는 여기서 정규식으로 넘겨짚지 않는다. 아포스트로피·&·St 는

@@ -30,6 +30,9 @@ const SUFFIXES = [
   / Rail Station$/,
   / DLR Station$/,
   / Station$/,
+  // `Paddington (H&C Line)-Underground` 처럼 하이픈으로 붙는 형태도 있다.
+  // 괄호를 지우고 나면 `Paddington-Underground` 가 남아 역 이름처럼 보인다.
+  /-(Underground|Rail|DLR)$/,
 ];
 
 /**
@@ -132,6 +135,11 @@ async function fetchLine(cfg) {
     return true;
   });
 
+  // 한 노선이 같은 역을 두 번 지날 수 있다. Circle 은 나선형이라 Paddington 을
+  // 두 번 들르고, 그건 데이터 오류가 아니라 실제 운행이다. 표시 이름은 그대로 두고
+  // id 만 유일하게 만든다 — id 가 겹치면 검증과 렌더링이 둘을 같은 역으로 본다.
+  const slugCount = new Map();
+
   const stations = ids.map((id) => {
     const stop = stops.get(id);
     if (!stop) throw new Error(`${cfg.id}: naptanId ${id} 의 좌표를 찾을 수 없습니다`);
@@ -140,8 +148,10 @@ async function fetchLine(cfg) {
     if (typeof stop.lat !== "number" || typeof stop.lon !== "number") {
       throw new Error(`${cfg.id}: ${name} 에 좌표가 없습니다`);
     }
+    const visit = (slugCount.get(slug) ?? 0) + 1;
+    slugCount.set(slug, visit);
     return {
-      id: slug,
+      id: visit === 1 ? slug : `${slug}-${visit}`,
       name,
       aliases: ALIASES[slug] ?? [],
       lat: round6(stop.lat),

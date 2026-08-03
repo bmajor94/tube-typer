@@ -319,13 +319,21 @@
       }
     },
     {
-      "id": "paddington-underground",
-      "name": "Paddington-Underground",
-      "aliases": [],
+      "id": "paddington-2",
+      "name": "Paddington",
+      "aliases": [
+        "london paddington"
+      ],
       "lat": 51.518187,
       "lon": -0.178306,
       "zone": "1",
-      "landmark": null
+      "landmark": {
+        "id": "paddington-station",
+        "title": "Paddington Station",
+        "blurb": "Brunel's iron shed, and a bear from darkest Peru.",
+        "art": "/art/landmarks/paddington-station.png",
+        "priority": 2
+      }
     },
     {
       "id": "royal-oak",

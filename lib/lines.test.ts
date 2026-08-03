@@ -86,8 +86,10 @@ describe("정답 판정 — 전 노선", () => {
     for (const station of line.stations) {
       for (const form of acceptedForms(station)) {
         const existing = owner.get(form);
+        // 같은 역을 두 번 지나는 경우(Circle 의 Paddington)는 충돌이 아니다.
+        // 그때는 id 만 다르고 이름이 같으므로 이름으로 비교한다.
         expect(
-          existing === undefined || existing.id === station.id,
+          existing === undefined || existing.name === station.name,
           `"${form}" 가 ${existing?.name} 와 ${station.name} 양쪽에 매칭됩니다`,
         ).toBe(true);
         owner.set(form, station);
