@@ -1,0 +1,373 @@
+{
+  "id": "circle",
+  "city": "london",
+  "name": "Circle line",
+  "displayName": "Circle Line",
+  "color": "#FFD300",
+  "textColor": "#113B92",
+  "opened": 1871,
+  "stationCount": 36,
+  "isCircular": true,
+  "notes": "2009년부터 완전한 원이 아니라 Hammersmith 로 빠지는 나선형이다. 데이터도 그 실제 운행 경로를 따른다.",
+  "stations": [
+    {
+      "id": "edgware-road",
+      "name": "Edgware Road",
+      "aliases": [],
+      "lat": 51.519858,
+      "lon": -0.167832,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "paddington",
+      "name": "Paddington",
+      "aliases": [
+        "london paddington"
+      ],
+      "lat": 51.516581,
+      "lon": -0.175689,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "bayswater",
+      "name": "Bayswater",
+      "aliases": [],
+      "lat": 51.512284,
+      "lon": -0.187938,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "notting-hill-gate",
+      "name": "Notting Hill Gate",
+      "aliases": [],
+      "lat": 51.509128,
+      "lon": -0.196104,
+      "zone": "1+2",
+      "landmark": null
+    },
+    {
+      "id": "high-street-kensington",
+      "name": "High Street Kensington",
+      "aliases": [],
+      "lat": 51.501055,
+      "lon": -0.192792,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "gloucester-road",
+      "name": "Gloucester Road",
+      "aliases": [],
+      "lat": 51.494316,
+      "lon": -0.182658,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "south-kensington",
+      "name": "South Kensington",
+      "aliases": [],
+      "lat": 51.494094,
+      "lon": -0.174138,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "sloane-square",
+      "name": "Sloane Square",
+      "aliases": [],
+      "lat": 51.49227,
+      "lon": -0.156377,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "victoria",
+      "name": "Victoria",
+      "aliases": [
+        "london victoria"
+      ],
+      "lat": 51.496359,
+      "lon": -0.143102,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "st-jamess-park",
+      "name": "St James's Park",
+      "aliases": [
+        "st james park"
+      ],
+      "lat": 51.499544,
+      "lon": -0.133608,
+      "zone": "1",
+      "landmark": {
+        "id": "buckingham-palace",
+        "title": "Buckingham Palace",
+        "blurb": "The palace stands at the far end of the park.",
+        "art": "/art/landmarks/buckingham-palace.png",
+        "priority": 2
+      }
+    },
+    {
+      "id": "westminster",
+      "name": "Westminster",
+      "aliases": [],
+      "lat": 51.50132,
+      "lon": -0.124861,
+      "zone": "1",
+      "landmark": {
+        "id": "big-ben",
+        "title": "Elizabeth Tower (Big Ben)",
+        "blurb": "The exit stairs open directly beneath it.",
+        "art": "/art/landmarks/big-ben.png",
+        "priority": 1
+      }
+    },
+    {
+      "id": "embankment",
+      "name": "Embankment",
+      "aliases": [],
+      "lat": 51.507058,
+      "lon": -0.122666,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "temple",
+      "name": "Temple",
+      "aliases": [],
+      "lat": 51.511006,
+      "lon": -0.11426,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "blackfriars",
+      "name": "Blackfriars",
+      "aliases": [],
+      "lat": 51.511581,
+      "lon": -0.103659,
+      "zone": "1",
+      "landmark": {
+        "id": "tate-modern",
+        "title": "Tate Modern",
+        "blurb": "Across the river by the Millennium Bridge.",
+        "art": "/art/landmarks/tate-modern.png",
+        "priority": 3
+      }
+    },
+    {
+      "id": "mansion-house",
+      "name": "Mansion House",
+      "aliases": [],
+      "lat": 51.512117,
+      "lon": -0.094009,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "cannon-street",
+      "name": "Cannon Street",
+      "aliases": [],
+      "lat": 51.51151,
+      "lon": -0.090432,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "monument",
+      "name": "Monument",
+      "aliases": [],
+      "lat": 51.5107,
+      "lon": -0.085969,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "tower-hill",
+      "name": "Tower Hill",
+      "aliases": [],
+      "lat": 51.509971,
+      "lon": -0.076546,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "aldgate",
+      "name": "Aldgate",
+      "aliases": [],
+      "lat": 51.514246,
+      "lon": -0.075689,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "liverpool-street",
+      "name": "Liverpool Street",
+      "aliases": [],
+      "lat": 51.517372,
+      "lon": -0.083182,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "moorgate",
+      "name": "Moorgate",
+      "aliases": [],
+      "lat": 51.518176,
+      "lon": -0.088322,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "barbican",
+      "name": "Barbican",
+      "aliases": [],
+      "lat": 51.520275,
+      "lon": -0.097993,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "farringdon",
+      "name": "Farringdon",
+      "aliases": [],
+      "lat": 51.520252,
+      "lon": -0.104913,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "kings-cross-st-pancras",
+      "name": "King's Cross St Pancras",
+      "aliases": [
+        "kings cross",
+        "kx",
+        "kings x",
+        "st pancras"
+      ],
+      "lat": 51.530663,
+      "lon": -0.123194,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "euston-square",
+      "name": "Euston Square",
+      "aliases": [],
+      "lat": 51.525604,
+      "lon": -0.135829,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "great-portland-street",
+      "name": "Great Portland Street",
+      "aliases": [],
+      "lat": 51.52384,
+      "lon": -0.144262,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "baker-street",
+      "name": "Baker Street",
+      "aliases": [],
+      "lat": 51.522883,
+      "lon": -0.15713,
+      "zone": "1",
+      "landmark": {
+        "id": "baker-street-221b",
+        "title": "221B Baker Street",
+        "blurb": "Sherlock Holmes' fictional address, now a museum.",
+        "art": "/art/landmarks/baker-street-221b.png",
+        "priority": 3
+      }
+    },
+    {
+      "id": "paddington-underground",
+      "name": "Paddington-Underground",
+      "aliases": [],
+      "lat": 51.518187,
+      "lon": -0.178306,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "royal-oak",
+      "name": "Royal Oak",
+      "aliases": [],
+      "lat": 51.519113,
+      "lon": -0.188748,
+      "zone": "2",
+      "landmark": null
+    },
+    {
+      "id": "westbourne-park",
+      "name": "Westbourne Park",
+      "aliases": [],
+      "lat": 51.52111,
+      "lon": -0.201065,
+      "zone": "2",
+      "landmark": null
+    },
+    {
+      "id": "ladbroke-grove",
+      "name": "Ladbroke Grove",
+      "aliases": [],
+      "lat": 51.517449,
+      "lon": -0.210391,
+      "zone": "2",
+      "landmark": null
+    },
+    {
+      "id": "latimer-road",
+      "name": "Latimer Road",
+      "aliases": [],
+      "lat": 51.513389,
+      "lon": -0.217799,
+      "zone": "2",
+      "landmark": null
+    },
+    {
+      "id": "wood-lane",
+      "name": "Wood Lane",
+      "aliases": [],
+      "lat": 51.509669,
+      "lon": -0.22453,
+      "zone": "2",
+      "landmark": null
+    },
+    {
+      "id": "shepherds-bush-market",
+      "name": "Shepherd's Bush Market",
+      "aliases": [],
+      "lat": 51.505579,
+      "lon": -0.226375,
+      "zone": "2",
+      "landmark": null
+    },
+    {
+      "id": "goldhawk-road",
+      "name": "Goldhawk Road",
+      "aliases": [],
+      "lat": 51.502005,
+      "lon": -0.226715,
+      "zone": "2",
+      "landmark": null
+    },
+    {
+      "id": "hammersmith",
+      "name": "Hammersmith",
+      "aliases": [],
+      "lat": 51.49339,
+      "lon": -0.22503,
+      "zone": "2",
+      "landmark": null
+    }
+  ]
+}

@@ -1,0 +1,375 @@
+{
+  "id": "piccadilly",
+  "city": "london",
+  "name": "Piccadilly line",
+  "displayName": "Piccadilly Line",
+  "color": "#003688",
+  "textColor": "#FFFFFF",
+  "opened": 1906,
+  "stationCount": 38,
+  "isCircular": false,
+  "notes": "Uxbridge 지선이 더 길지만, 사람들이 이 노선이라고 하면 히스로행이다.",
+  "stations": [
+    {
+      "id": "cockfosters",
+      "name": "Cockfosters",
+      "aliases": [],
+      "lat": 51.65152,
+      "lon": -0.149171,
+      "zone": "5",
+      "landmark": null
+    },
+    {
+      "id": "oakwood",
+      "name": "Oakwood",
+      "aliases": [],
+      "lat": 51.647726,
+      "lon": -0.132182,
+      "zone": "5",
+      "landmark": null
+    },
+    {
+      "id": "southgate",
+      "name": "Southgate",
+      "aliases": [],
+      "lat": 51.632315,
+      "lon": -0.127816,
+      "zone": "4",
+      "landmark": null
+    },
+    {
+      "id": "arnos-grove",
+      "name": "Arnos Grove",
+      "aliases": [],
+      "lat": 51.616446,
+      "lon": -0.133062,
+      "zone": "4",
+      "landmark": null
+    },
+    {
+      "id": "bounds-green",
+      "name": "Bounds Green",
+      "aliases": [],
+      "lat": 51.607034,
+      "lon": -0.124235,
+      "zone": "3+4",
+      "landmark": null
+    },
+    {
+      "id": "wood-green",
+      "name": "Wood Green",
+      "aliases": [],
+      "lat": 51.597479,
+      "lon": -0.109886,
+      "zone": "3",
+      "landmark": null
+    },
+    {
+      "id": "turnpike-lane",
+      "name": "Turnpike Lane",
+      "aliases": [],
+      "lat": 51.590272,
+      "lon": -0.102953,
+      "zone": "3",
+      "landmark": null
+    },
+    {
+      "id": "manor-house",
+      "name": "Manor House",
+      "aliases": [],
+      "lat": 51.570738,
+      "lon": -0.096118,
+      "zone": "2+3",
+      "landmark": null
+    },
+    {
+      "id": "finsbury-park",
+      "name": "Finsbury Park",
+      "aliases": [],
+      "lat": 51.564158,
+      "lon": -0.106825,
+      "zone": "2",
+      "landmark": null
+    },
+    {
+      "id": "arsenal",
+      "name": "Arsenal",
+      "aliases": [],
+      "lat": 51.558655,
+      "lon": -0.107457,
+      "zone": "2",
+      "landmark": null
+    },
+    {
+      "id": "holloway-road",
+      "name": "Holloway Road",
+      "aliases": [],
+      "lat": 51.552697,
+      "lon": -0.113244,
+      "zone": "2",
+      "landmark": null
+    },
+    {
+      "id": "caledonian-road",
+      "name": "Caledonian Road",
+      "aliases": [],
+      "lat": 51.548519,
+      "lon": -0.118493,
+      "zone": "2",
+      "landmark": null
+    },
+    {
+      "id": "kings-cross-st-pancras",
+      "name": "King's Cross St Pancras",
+      "aliases": [
+        "kings cross",
+        "kx",
+        "kings x",
+        "st pancras"
+      ],
+      "lat": 51.530663,
+      "lon": -0.123194,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "russell-square",
+      "name": "Russell Square",
+      "aliases": [],
+      "lat": 51.523073,
+      "lon": -0.124285,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "holborn",
+      "name": "Holborn",
+      "aliases": [],
+      "lat": 51.51758,
+      "lon": -0.120475,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "covent-garden",
+      "name": "Covent Garden",
+      "aliases": [],
+      "lat": 51.513093,
+      "lon": -0.124436,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "leicester-square",
+      "name": "Leicester Square",
+      "aliases": [],
+      "lat": 51.511386,
+      "lon": -0.128426,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "piccadilly-circus",
+      "name": "Piccadilly Circus",
+      "aliases": [],
+      "lat": 51.51005,
+      "lon": -0.133798,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "green-park",
+      "name": "Green Park",
+      "aliases": [],
+      "lat": 51.506947,
+      "lon": -0.142787,
+      "zone": "1",
+      "landmark": {
+        "id": "buckingham-palace",
+        "title": "Buckingham Palace",
+        "blurb": "A short walk south through the park.",
+        "art": "/art/landmarks/buckingham-palace.png",
+        "priority": 2
+      }
+    },
+    {
+      "id": "hyde-park-corner",
+      "name": "Hyde Park Corner",
+      "aliases": [],
+      "lat": 51.503035,
+      "lon": -0.152441,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "knightsbridge",
+      "name": "Knightsbridge",
+      "aliases": [],
+      "lat": 51.501669,
+      "lon": -0.160508,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "south-kensington",
+      "name": "South Kensington",
+      "aliases": [],
+      "lat": 51.494094,
+      "lon": -0.174138,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "gloucester-road",
+      "name": "Gloucester Road",
+      "aliases": [],
+      "lat": 51.494316,
+      "lon": -0.182658,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "earls-court",
+      "name": "Earl's Court",
+      "aliases": [
+        "earls ct"
+      ],
+      "lat": 51.492063,
+      "lon": -0.193378,
+      "zone": "1+2",
+      "landmark": null
+    },
+    {
+      "id": "barons-court",
+      "name": "Barons Court",
+      "aliases": [],
+      "lat": 51.490311,
+      "lon": -0.213427,
+      "zone": "2",
+      "landmark": null
+    },
+    {
+      "id": "hammersmith",
+      "name": "Hammersmith",
+      "aliases": [],
+      "lat": 51.4923,
+      "lon": -0.22362,
+      "zone": "2",
+      "landmark": null
+    },
+    {
+      "id": "turnham-green",
+      "name": "Turnham Green",
+      "aliases": [],
+      "lat": 51.495148,
+      "lon": -0.254555,
+      "zone": "2+3",
+      "landmark": null
+    },
+    {
+      "id": "acton-town",
+      "name": "Acton Town",
+      "aliases": [],
+      "lat": 51.503057,
+      "lon": -0.280462,
+      "zone": "3",
+      "landmark": null
+    },
+    {
+      "id": "south-ealing",
+      "name": "South Ealing",
+      "aliases": [],
+      "lat": 51.501003,
+      "lon": -0.307424,
+      "zone": "3",
+      "landmark": null
+    },
+    {
+      "id": "northfields",
+      "name": "Northfields",
+      "aliases": [],
+      "lat": 51.499319,
+      "lon": -0.314719,
+      "zone": "3",
+      "landmark": null
+    },
+    {
+      "id": "boston-manor",
+      "name": "Boston Manor",
+      "aliases": [],
+      "lat": 51.495635,
+      "lon": -0.324939,
+      "zone": "4",
+      "landmark": null
+    },
+    {
+      "id": "osterley",
+      "name": "Osterley",
+      "aliases": [],
+      "lat": 51.481274,
+      "lon": -0.352224,
+      "zone": "4",
+      "landmark": null
+    },
+    {
+      "id": "hounslow-east",
+      "name": "Hounslow East",
+      "aliases": [],
+      "lat": 51.473213,
+      "lon": -0.356474,
+      "zone": "4",
+      "landmark": null
+    },
+    {
+      "id": "hounslow-central",
+      "name": "Hounslow Central",
+      "aliases": [],
+      "lat": 51.471295,
+      "lon": -0.366578,
+      "zone": "4",
+      "landmark": null
+    },
+    {
+      "id": "hounslow-west",
+      "name": "Hounslow West",
+      "aliases": [],
+      "lat": 51.473469,
+      "lon": -0.386544,
+      "zone": "5",
+      "landmark": null
+    },
+    {
+      "id": "hatton-cross",
+      "name": "Hatton Cross",
+      "aliases": [],
+      "lat": 51.466747,
+      "lon": -0.423191,
+      "zone": "5+6",
+      "landmark": null
+    },
+    {
+      "id": "heathrow-terminals-2-3",
+      "name": "Heathrow Terminals 2 & 3",
+      "aliases": [
+        "heathrow t2 t3",
+        "heathrow terminal 2",
+        "heathrow terminal 3"
+      ],
+      "lat": 51.471235,
+      "lon": -0.452265,
+      "zone": "6",
+      "landmark": null
+    },
+    {
+      "id": "heathrow-terminal-5",
+      "name": "Heathrow Terminal 5",
+      "aliases": [
+        "heathrow t5"
+      ],
+      "lat": 51.470052,
+      "lon": -0.49056,
+      "zone": "6",
+      "landmark": null
+    }
+  ]
+}

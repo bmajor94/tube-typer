@@ -1,0 +1,315 @@
+{
+  "id": "northern",
+  "city": "london",
+  "name": "Northern line",
+  "displayName": "Northern Line",
+  "color": "#000000",
+  "textColor": "#FFFFFF",
+  "opened": 1890,
+  "stationCount": 32,
+  "isCircular": false,
+  "notes": "Bank 지선과 Charing Cross 지선 중 Bank 경로를 대표로 잡았다.",
+  "stations": [
+    {
+      "id": "high-barnet",
+      "name": "High Barnet",
+      "aliases": [],
+      "lat": 51.650541,
+      "lon": -0.194298,
+      "zone": "5",
+      "landmark": null
+    },
+    {
+      "id": "totteridge-whetstone",
+      "name": "Totteridge & Whetstone",
+      "aliases": [],
+      "lat": 51.630597,
+      "lon": -0.17921,
+      "zone": "4",
+      "landmark": null
+    },
+    {
+      "id": "woodside-park",
+      "name": "Woodside Park",
+      "aliases": [],
+      "lat": 51.618014,
+      "lon": -0.18542,
+      "zone": "4",
+      "landmark": null
+    },
+    {
+      "id": "west-finchley",
+      "name": "West Finchley",
+      "aliases": [],
+      "lat": 51.609426,
+      "lon": -0.188362,
+      "zone": "4",
+      "landmark": null
+    },
+    {
+      "id": "finchley-central",
+      "name": "Finchley Central",
+      "aliases": [],
+      "lat": 51.600921,
+      "lon": -0.192527,
+      "zone": "4",
+      "landmark": null
+    },
+    {
+      "id": "east-finchley",
+      "name": "East Finchley",
+      "aliases": [],
+      "lat": 51.587131,
+      "lon": -0.165012,
+      "zone": "3",
+      "landmark": null
+    },
+    {
+      "id": "highgate",
+      "name": "Highgate",
+      "aliases": [],
+      "lat": 51.577532,
+      "lon": -0.145857,
+      "zone": "3",
+      "landmark": null
+    },
+    {
+      "id": "archway",
+      "name": "Archway",
+      "aliases": [],
+      "lat": 51.565478,
+      "lon": -0.134819,
+      "zone": "2+3",
+      "landmark": null
+    },
+    {
+      "id": "tufnell-park",
+      "name": "Tufnell Park",
+      "aliases": [],
+      "lat": 51.556822,
+      "lon": -0.138433,
+      "zone": "2",
+      "landmark": null
+    },
+    {
+      "id": "kentish-town",
+      "name": "Kentish Town",
+      "aliases": [],
+      "lat": 51.550312,
+      "lon": -0.140733,
+      "zone": "2",
+      "landmark": null
+    },
+    {
+      "id": "camden-town",
+      "name": "Camden Town",
+      "aliases": [],
+      "lat": 51.539292,
+      "lon": -0.14274,
+      "zone": "2",
+      "landmark": null
+    },
+    {
+      "id": "euston",
+      "name": "Euston",
+      "aliases": [],
+      "lat": 51.527999,
+      "lon": -0.133785,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "kings-cross-st-pancras",
+      "name": "King's Cross St Pancras",
+      "aliases": [
+        "kings cross",
+        "kx",
+        "kings x",
+        "st pancras"
+      ],
+      "lat": 51.530663,
+      "lon": -0.123194,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "angel",
+      "name": "Angel",
+      "aliases": [],
+      "lat": 51.532624,
+      "lon": -0.105898,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "old-street",
+      "name": "Old Street",
+      "aliases": [],
+      "lat": 51.525864,
+      "lon": -0.08777,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "moorgate",
+      "name": "Moorgate",
+      "aliases": [],
+      "lat": 51.518176,
+      "lon": -0.088322,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "bank",
+      "name": "Bank",
+      "aliases": [],
+      "lat": 51.513132,
+      "lon": -0.090047,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "london-bridge",
+      "name": "London Bridge",
+      "aliases": [],
+      "lat": 51.505721,
+      "lon": -0.088873,
+      "zone": "1",
+      "landmark": {
+        "id": "the-shard",
+        "title": "The Shard",
+        "blurb": "Western Europe's tallest building, straight above the station.",
+        "art": "/art/landmarks/the-shard.png",
+        "priority": 1
+      }
+    },
+    {
+      "id": "borough",
+      "name": "Borough",
+      "aliases": [],
+      "lat": 51.501199,
+      "lon": -0.09337,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "elephant-castle",
+      "name": "Elephant & Castle",
+      "aliases": [
+        "elephant"
+      ],
+      "lat": 51.494536,
+      "lon": -0.100606,
+      "zone": "1+2",
+      "landmark": null
+    },
+    {
+      "id": "kennington",
+      "name": "Kennington",
+      "aliases": [],
+      "lat": 51.488337,
+      "lon": -0.105963,
+      "zone": "1+2",
+      "landmark": null
+    },
+    {
+      "id": "oval",
+      "name": "Oval",
+      "aliases": [],
+      "lat": 51.48185,
+      "lon": -0.112439,
+      "zone": "2",
+      "landmark": null
+    },
+    {
+      "id": "stockwell",
+      "name": "Stockwell",
+      "aliases": [],
+      "lat": 51.472184,
+      "lon": -0.122644,
+      "zone": "2",
+      "landmark": null
+    },
+    {
+      "id": "clapham-north",
+      "name": "Clapham North",
+      "aliases": [],
+      "lat": 51.465135,
+      "lon": -0.130016,
+      "zone": "2",
+      "landmark": null
+    },
+    {
+      "id": "clapham-common",
+      "name": "Clapham Common",
+      "aliases": [],
+      "lat": 51.461742,
+      "lon": -0.138317,
+      "zone": "2",
+      "landmark": null
+    },
+    {
+      "id": "clapham-south",
+      "name": "Clapham South",
+      "aliases": [],
+      "lat": 51.452654,
+      "lon": -0.147582,
+      "zone": "2+3",
+      "landmark": null
+    },
+    {
+      "id": "balham",
+      "name": "Balham",
+      "aliases": [],
+      "lat": 51.443288,
+      "lon": -0.152997,
+      "zone": "3",
+      "landmark": null
+    },
+    {
+      "id": "tooting-bec",
+      "name": "Tooting Bec",
+      "aliases": [],
+      "lat": 51.435678,
+      "lon": -0.159736,
+      "zone": "3",
+      "landmark": null
+    },
+    {
+      "id": "tooting-broadway",
+      "name": "Tooting Broadway",
+      "aliases": [],
+      "lat": 51.42763,
+      "lon": -0.168374,
+      "zone": "3",
+      "landmark": null
+    },
+    {
+      "id": "colliers-wood",
+      "name": "Colliers Wood",
+      "aliases": [],
+      "lat": 51.41816,
+      "lon": -0.178086,
+      "zone": "3",
+      "landmark": null
+    },
+    {
+      "id": "south-wimbledon",
+      "name": "South Wimbledon",
+      "aliases": [],
+      "lat": 51.415309,
+      "lon": -0.192005,
+      "zone": "3+4",
+      "landmark": null
+    },
+    {
+      "id": "morden",
+      "name": "Morden",
+      "aliases": [],
+      "lat": 51.402142,
+      "lon": -0.194839,
+      "zone": "4",
+      "landmark": null
+    }
+  ]
+}

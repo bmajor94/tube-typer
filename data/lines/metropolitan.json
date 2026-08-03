@@ -1,0 +1,241 @@
+{
+  "id": "metropolitan",
+  "city": "london",
+  "name": "Metropolitan line",
+  "displayName": "Metropolitan Line",
+  "color": "#9B0056",
+  "textColor": "#FFFFFF",
+  "opened": 1863,
+  "stationCount": 23,
+  "isCircular": false,
+  "maxGapKm": 8,
+  "notes": "세계 최초의 지하철. Amersham·Chalfont 은 런던을 벗어난 Buckinghamshire 다.",
+  "stations": [
+    {
+      "id": "amersham",
+      "name": "Amersham",
+      "aliases": [],
+      "lat": 51.674126,
+      "lon": -0.607714,
+      "zone": "9",
+      "landmark": null
+    },
+    {
+      "id": "chalfont-latimer",
+      "name": "Chalfont & Latimer",
+      "aliases": [],
+      "lat": 51.667985,
+      "lon": -0.560689,
+      "zone": "8",
+      "landmark": null
+    },
+    {
+      "id": "chorleywood",
+      "name": "Chorleywood",
+      "aliases": [],
+      "lat": 51.654358,
+      "lon": -0.518461,
+      "zone": "7",
+      "landmark": null
+    },
+    {
+      "id": "rickmansworth",
+      "name": "Rickmansworth",
+      "aliases": [],
+      "lat": 51.640207,
+      "lon": -0.473703,
+      "zone": "7",
+      "landmark": null
+    },
+    {
+      "id": "moor-park",
+      "name": "Moor Park",
+      "aliases": [],
+      "lat": 51.629845,
+      "lon": -0.432454,
+      "zone": "6+7",
+      "landmark": null
+    },
+    {
+      "id": "northwood",
+      "name": "Northwood",
+      "aliases": [],
+      "lat": 51.611053,
+      "lon": -0.423829,
+      "zone": "6",
+      "landmark": null
+    },
+    {
+      "id": "northwood-hills",
+      "name": "Northwood Hills",
+      "aliases": [],
+      "lat": 51.600572,
+      "lon": -0.409464,
+      "zone": "6",
+      "landmark": null
+    },
+    {
+      "id": "pinner",
+      "name": "Pinner",
+      "aliases": [],
+      "lat": 51.592901,
+      "lon": -0.381161,
+      "zone": "5",
+      "landmark": null
+    },
+    {
+      "id": "north-harrow",
+      "name": "North Harrow",
+      "aliases": [],
+      "lat": 51.584872,
+      "lon": -0.362408,
+      "zone": "5",
+      "landmark": null
+    },
+    {
+      "id": "harrow-on-the-hill",
+      "name": "Harrow-on-the-Hill",
+      "aliases": [],
+      "lat": 51.579195,
+      "lon": -0.337225,
+      "zone": "5",
+      "landmark": null
+    },
+    {
+      "id": "northwick-park",
+      "name": "Northwick Park",
+      "aliases": [],
+      "lat": 51.578481,
+      "lon": -0.318056,
+      "zone": "4",
+      "landmark": null
+    },
+    {
+      "id": "preston-road",
+      "name": "Preston Road",
+      "aliases": [],
+      "lat": 51.571972,
+      "lon": -0.295107,
+      "zone": "4",
+      "landmark": null
+    },
+    {
+      "id": "wembley-park",
+      "name": "Wembley Park",
+      "aliases": [
+        "wembley"
+      ],
+      "lat": 51.563198,
+      "lon": -0.279262,
+      "zone": "4",
+      "landmark": {
+        "id": "wembley-stadium",
+        "title": "Wembley Stadium",
+        "blurb": "The arch of the national stadium, visible across north-west London.",
+        "art": "/art/landmarks/wembley-stadium.png",
+        "priority": 1
+      }
+    },
+    {
+      "id": "finchley-road",
+      "name": "Finchley Road",
+      "aliases": [],
+      "lat": 51.546825,
+      "lon": -0.179845,
+      "zone": "2",
+      "landmark": null
+    },
+    {
+      "id": "baker-street",
+      "name": "Baker Street",
+      "aliases": [],
+      "lat": 51.522883,
+      "lon": -0.15713,
+      "zone": "1",
+      "landmark": {
+        "id": "baker-street-221b",
+        "title": "221B Baker Street",
+        "blurb": "Sherlock Holmes' fictional address, now a museum.",
+        "art": "/art/landmarks/baker-street-221b.png",
+        "priority": 3
+      }
+    },
+    {
+      "id": "great-portland-street",
+      "name": "Great Portland Street",
+      "aliases": [],
+      "lat": 51.52384,
+      "lon": -0.144262,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "euston-square",
+      "name": "Euston Square",
+      "aliases": [],
+      "lat": 51.525604,
+      "lon": -0.135829,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "kings-cross-st-pancras",
+      "name": "King's Cross St Pancras",
+      "aliases": [
+        "kings cross",
+        "kx",
+        "kings x",
+        "st pancras"
+      ],
+      "lat": 51.530663,
+      "lon": -0.123194,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "farringdon",
+      "name": "Farringdon",
+      "aliases": [],
+      "lat": 51.520252,
+      "lon": -0.104913,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "barbican",
+      "name": "Barbican",
+      "aliases": [],
+      "lat": 51.520275,
+      "lon": -0.097993,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "moorgate",
+      "name": "Moorgate",
+      "aliases": [],
+      "lat": 51.518176,
+      "lon": -0.088322,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "liverpool-street",
+      "name": "Liverpool Street",
+      "aliases": [],
+      "lat": 51.517372,
+      "lon": -0.083182,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "aldgate",
+      "name": "Aldgate",
+      "aliases": [],
+      "lat": 51.514246,
+      "lon": -0.075689,
+      "zone": "1",
+      "landmark": null
+    }
+  ]
+}

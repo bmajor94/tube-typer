@@ -1,0 +1,257 @@
+{
+  "id": "bakerloo",
+  "city": "london",
+  "name": "Bakerloo line",
+  "displayName": "Bakerloo Line",
+  "color": "#B36305",
+  "textColor": "#FFFFFF",
+  "opened": 1906,
+  "stationCount": 25,
+  "isCircular": false,
+  "notes": "Baker Street 와 Waterloo 를 이어 붙인 이름. 북서 교외에서 시내 남쪽까지.",
+  "stations": [
+    {
+      "id": "harrow-wealdstone",
+      "name": "Harrow & Wealdstone",
+      "aliases": [],
+      "lat": 51.592268,
+      "lon": -0.335217,
+      "zone": "5",
+      "landmark": null
+    },
+    {
+      "id": "kenton",
+      "name": "Kenton",
+      "aliases": [],
+      "lat": 51.581756,
+      "lon": -0.31691,
+      "zone": "4",
+      "landmark": null
+    },
+    {
+      "id": "south-kenton",
+      "name": "South Kenton",
+      "aliases": [],
+      "lat": 51.570232,
+      "lon": -0.308433,
+      "zone": "4",
+      "landmark": null
+    },
+    {
+      "id": "north-wembley",
+      "name": "North Wembley",
+      "aliases": [],
+      "lat": 51.562551,
+      "lon": -0.304,
+      "zone": "4",
+      "landmark": null
+    },
+    {
+      "id": "wembley-central",
+      "name": "Wembley Central",
+      "aliases": [],
+      "lat": 51.552304,
+      "lon": -0.296852,
+      "zone": "4",
+      "landmark": null
+    },
+    {
+      "id": "stonebridge-park",
+      "name": "Stonebridge Park",
+      "aliases": [],
+      "lat": 51.543959,
+      "lon": -0.275892,
+      "zone": "3",
+      "landmark": null
+    },
+    {
+      "id": "harlesden",
+      "name": "Harlesden",
+      "aliases": [],
+      "lat": 51.53631,
+      "lon": -0.257883,
+      "zone": "3",
+      "landmark": null
+    },
+    {
+      "id": "willesden-junction",
+      "name": "Willesden Junction",
+      "aliases": [],
+      "lat": 51.532259,
+      "lon": -0.244283,
+      "zone": "2+3",
+      "landmark": null
+    },
+    {
+      "id": "kensal-green",
+      "name": "Kensal Green",
+      "aliases": [],
+      "lat": 51.530539,
+      "lon": -0.225016,
+      "zone": "2",
+      "landmark": null
+    },
+    {
+      "id": "queens-park",
+      "name": "Queen's Park",
+      "aliases": [],
+      "lat": 51.534158,
+      "lon": -0.204574,
+      "zone": "2",
+      "landmark": null
+    },
+    {
+      "id": "kilburn-park",
+      "name": "Kilburn Park",
+      "aliases": [],
+      "lat": 51.534979,
+      "lon": -0.194232,
+      "zone": "2",
+      "landmark": null
+    },
+    {
+      "id": "maida-vale",
+      "name": "Maida Vale",
+      "aliases": [],
+      "lat": 51.529777,
+      "lon": -0.185758,
+      "zone": "2",
+      "landmark": null
+    },
+    {
+      "id": "warwick-avenue",
+      "name": "Warwick Avenue",
+      "aliases": [],
+      "lat": 51.523263,
+      "lon": -0.183783,
+      "zone": "2",
+      "landmark": null
+    },
+    {
+      "id": "paddington",
+      "name": "Paddington",
+      "aliases": [
+        "london paddington"
+      ],
+      "lat": 51.516581,
+      "lon": -0.175689,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "edgware-road",
+      "name": "Edgware Road",
+      "aliases": [],
+      "lat": 51.520299,
+      "lon": -0.17015,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "marylebone",
+      "name": "Marylebone",
+      "aliases": [],
+      "lat": 51.522322,
+      "lon": -0.163207,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "baker-street",
+      "name": "Baker Street",
+      "aliases": [],
+      "lat": 51.522883,
+      "lon": -0.15713,
+      "zone": "1",
+      "landmark": {
+        "id": "baker-street-221b",
+        "title": "221B Baker Street",
+        "blurb": "Sherlock Holmes' fictional address, now a museum.",
+        "art": "/art/landmarks/baker-street-221b.png",
+        "priority": 3
+      }
+    },
+    {
+      "id": "regents-park",
+      "name": "Regent's Park",
+      "aliases": [],
+      "lat": 51.523344,
+      "lon": -0.146444,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "oxford-circus",
+      "name": "Oxford Circus",
+      "aliases": [],
+      "lat": 51.515224,
+      "lon": -0.141903,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "piccadilly-circus",
+      "name": "Piccadilly Circus",
+      "aliases": [],
+      "lat": 51.51005,
+      "lon": -0.133798,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "charing-cross",
+      "name": "Charing Cross",
+      "aliases": [],
+      "lat": 51.50741,
+      "lon": -0.127277,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "embankment",
+      "name": "Embankment",
+      "aliases": [],
+      "lat": 51.507058,
+      "lon": -0.122666,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "waterloo",
+      "name": "Waterloo",
+      "aliases": [
+        "london waterloo"
+      ],
+      "lat": 51.503299,
+      "lon": -0.11478,
+      "zone": "1",
+      "landmark": {
+        "id": "london-eye",
+        "title": "London Eye",
+        "blurb": "135 metres over the South Bank.",
+        "art": "/art/landmarks/london-eye.png",
+        "priority": 1
+      }
+    },
+    {
+      "id": "lambeth-north",
+      "name": "Lambeth North",
+      "aliases": [],
+      "lat": 51.498808,
+      "lon": -0.112315,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "elephant-castle",
+      "name": "Elephant & Castle",
+      "aliases": [
+        "elephant"
+      ],
+      "lat": 51.494536,
+      "lon": -0.100606,
+      "zone": "1+2",
+      "landmark": null
+    }
+  ]
+}

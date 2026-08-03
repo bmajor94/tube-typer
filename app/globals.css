@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+/*
+ * 게임 UI 색은 캔버스 팔레트(lib/render/palette.ts)와 같은 계열이어야 한다.
+ * UI 만 따로 놀면 캔버스가 "배경 이미지"처럼 분리돼 보인다.
+ */
+:root {
+  --ink: #1a2430;
+  --paper: #f5efe3;
+  --accent: #d9a441;
+  --error: #e0764a;
+
+  --background: var(--ink);
+  --foreground: var(--paper);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+  /* 타이핑 중 스페이스로 스크롤되면 게임이 망가진다 */
+  overscroll-behavior: none;
+}
+
+/* 오답 순간의 미세 shake. 100ms 를 넘기면 짜증이 난다. */
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-4px); }
+  75% { transform: translateX(4px); }
+}
+.animate-shake {
+  animation: shake 0.1s linear;
+}
+
+@keyframes blink {
+  0%, 45% { opacity: 1; }
+  55%, 100% { opacity: 0; }
+}
+.animate-blink {
+  animation: blink 1.05s step-end infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-shake,
+  .animate-blink {
+    animation: none;
+  }
+}

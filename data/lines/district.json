@@ -1,0 +1,425 @@
+{
+  "id": "district",
+  "city": "london",
+  "name": "District line",
+  "displayName": "District Line",
+  "color": "#00782A",
+  "textColor": "#FFFFFF",
+  "opened": 1868,
+  "stationCount": 43,
+  "isCircular": false,
+  "notes": "역 수가 가장 많은 노선. Upminster–Ealing Broadway 가 가장 긴 단일 운행 경로다.",
+  "stations": [
+    {
+      "id": "upminster",
+      "name": "Upminster",
+      "aliases": [],
+      "lat": 51.559063,
+      "lon": 0.250882,
+      "zone": "6",
+      "landmark": null
+    },
+    {
+      "id": "upminster-bridge",
+      "name": "Upminster Bridge",
+      "aliases": [],
+      "lat": 51.55856,
+      "lon": 0.235809,
+      "zone": "6",
+      "landmark": null
+    },
+    {
+      "id": "hornchurch",
+      "name": "Hornchurch",
+      "aliases": [],
+      "lat": 51.554093,
+      "lon": 0.219116,
+      "zone": "6",
+      "landmark": null
+    },
+    {
+      "id": "elm-park",
+      "name": "Elm Park",
+      "aliases": [],
+      "lat": 51.549775,
+      "lon": 0.19864,
+      "zone": "6",
+      "landmark": null
+    },
+    {
+      "id": "dagenham-east",
+      "name": "Dagenham East",
+      "aliases": [],
+      "lat": 51.544096,
+      "lon": 0.166017,
+      "zone": "5",
+      "landmark": null
+    },
+    {
+      "id": "dagenham-heathway",
+      "name": "Dagenham Heathway",
+      "aliases": [],
+      "lat": 51.541639,
+      "lon": 0.147527,
+      "zone": "5",
+      "landmark": null
+    },
+    {
+      "id": "becontree",
+      "name": "Becontree",
+      "aliases": [],
+      "lat": 51.540331,
+      "lon": 0.127016,
+      "zone": "5",
+      "landmark": null
+    },
+    {
+      "id": "upney",
+      "name": "Upney",
+      "aliases": [],
+      "lat": 51.538372,
+      "lon": 0.10153,
+      "zone": "4",
+      "landmark": null
+    },
+    {
+      "id": "barking",
+      "name": "Barking",
+      "aliases": [],
+      "lat": 51.539321,
+      "lon": 0.081053,
+      "zone": "4",
+      "landmark": null
+    },
+    {
+      "id": "east-ham",
+      "name": "East Ham",
+      "aliases": [],
+      "lat": 51.538948,
+      "lon": 0.051186,
+      "zone": "3+4",
+      "landmark": null
+    },
+    {
+      "id": "upton-park",
+      "name": "Upton Park",
+      "aliases": [],
+      "lat": 51.53534,
+      "lon": 0.035263,
+      "zone": "3",
+      "landmark": null
+    },
+    {
+      "id": "plaistow",
+      "name": "Plaistow",
+      "aliases": [],
+      "lat": 51.531341,
+      "lon": 0.017451,
+      "zone": "3",
+      "landmark": null
+    },
+    {
+      "id": "west-ham",
+      "name": "West Ham",
+      "aliases": [],
+      "lat": 51.528136,
+      "lon": 0.005055,
+      "zone": "2/3",
+      "landmark": null
+    },
+    {
+      "id": "bromley-by-bow",
+      "name": "Bromley-by-Bow",
+      "aliases": [],
+      "lat": 51.524839,
+      "lon": -0.011538,
+      "zone": "2/3",
+      "landmark": null
+    },
+    {
+      "id": "bow-road",
+      "name": "Bow Road",
+      "aliases": [],
+      "lat": 51.52694,
+      "lon": -0.025128,
+      "zone": "2",
+      "landmark": null
+    },
+    {
+      "id": "mile-end",
+      "name": "Mile End",
+      "aliases": [],
+      "lat": 51.525122,
+      "lon": -0.03364,
+      "zone": "2",
+      "landmark": null
+    },
+    {
+      "id": "stepney-green",
+      "name": "Stepney Green",
+      "aliases": [],
+      "lat": 51.521858,
+      "lon": -0.046596,
+      "zone": "2",
+      "landmark": null
+    },
+    {
+      "id": "whitechapel",
+      "name": "Whitechapel",
+      "aliases": [],
+      "lat": 51.519518,
+      "lon": -0.059971,
+      "zone": "2",
+      "landmark": null
+    },
+    {
+      "id": "aldgate-east",
+      "name": "Aldgate East",
+      "aliases": [],
+      "lat": 51.515037,
+      "lon": -0.072384,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "tower-hill",
+      "name": "Tower Hill",
+      "aliases": [],
+      "lat": 51.509971,
+      "lon": -0.076546,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "monument",
+      "name": "Monument",
+      "aliases": [],
+      "lat": 51.5107,
+      "lon": -0.085969,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "cannon-street",
+      "name": "Cannon Street",
+      "aliases": [],
+      "lat": 51.51151,
+      "lon": -0.090432,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "mansion-house",
+      "name": "Mansion House",
+      "aliases": [],
+      "lat": 51.512117,
+      "lon": -0.094009,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "blackfriars",
+      "name": "Blackfriars",
+      "aliases": [],
+      "lat": 51.511581,
+      "lon": -0.103659,
+      "zone": "1",
+      "landmark": {
+        "id": "tate-modern",
+        "title": "Tate Modern",
+        "blurb": "Across the river by the Millennium Bridge.",
+        "art": "/art/landmarks/tate-modern.png",
+        "priority": 3
+      }
+    },
+    {
+      "id": "temple",
+      "name": "Temple",
+      "aliases": [],
+      "lat": 51.511006,
+      "lon": -0.11426,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "embankment",
+      "name": "Embankment",
+      "aliases": [],
+      "lat": 51.507058,
+      "lon": -0.122666,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "westminster",
+      "name": "Westminster",
+      "aliases": [],
+      "lat": 51.50132,
+      "lon": -0.124861,
+      "zone": "1",
+      "landmark": {
+        "id": "big-ben",
+        "title": "Elizabeth Tower (Big Ben)",
+        "blurb": "The exit stairs open directly beneath it.",
+        "art": "/art/landmarks/big-ben.png",
+        "priority": 1
+      }
+    },
+    {
+      "id": "st-jamess-park",
+      "name": "St James's Park",
+      "aliases": [
+        "st james park"
+      ],
+      "lat": 51.499544,
+      "lon": -0.133608,
+      "zone": "1",
+      "landmark": {
+        "id": "buckingham-palace",
+        "title": "Buckingham Palace",
+        "blurb": "The palace stands at the far end of the park.",
+        "art": "/art/landmarks/buckingham-palace.png",
+        "priority": 2
+      }
+    },
+    {
+      "id": "victoria",
+      "name": "Victoria",
+      "aliases": [
+        "london victoria"
+      ],
+      "lat": 51.496359,
+      "lon": -0.143102,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "sloane-square",
+      "name": "Sloane Square",
+      "aliases": [],
+      "lat": 51.49227,
+      "lon": -0.156377,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "south-kensington",
+      "name": "South Kensington",
+      "aliases": [],
+      "lat": 51.494094,
+      "lon": -0.174138,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "gloucester-road",
+      "name": "Gloucester Road",
+      "aliases": [],
+      "lat": 51.494316,
+      "lon": -0.182658,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "earls-court",
+      "name": "Earl's Court",
+      "aliases": [
+        "earls ct"
+      ],
+      "lat": 51.492063,
+      "lon": -0.193378,
+      "zone": "1+2",
+      "landmark": null
+    },
+    {
+      "id": "west-kensington",
+      "name": "West Kensington",
+      "aliases": [],
+      "lat": 51.490459,
+      "lon": -0.206636,
+      "zone": "2",
+      "landmark": null
+    },
+    {
+      "id": "barons-court",
+      "name": "Barons Court",
+      "aliases": [],
+      "lat": 51.490311,
+      "lon": -0.213427,
+      "zone": "2",
+      "landmark": null
+    },
+    {
+      "id": "hammersmith",
+      "name": "Hammersmith",
+      "aliases": [],
+      "lat": 51.4923,
+      "lon": -0.22362,
+      "zone": "2",
+      "landmark": null
+    },
+    {
+      "id": "ravenscourt-park",
+      "name": "Ravenscourt Park",
+      "aliases": [],
+      "lat": 51.494122,
+      "lon": -0.235881,
+      "zone": "2",
+      "landmark": null
+    },
+    {
+      "id": "stamford-brook",
+      "name": "Stamford Brook",
+      "aliases": [],
+      "lat": 51.494917,
+      "lon": -0.245704,
+      "zone": "2",
+      "landmark": null
+    },
+    {
+      "id": "turnham-green",
+      "name": "Turnham Green",
+      "aliases": [],
+      "lat": 51.495148,
+      "lon": -0.254555,
+      "zone": "2+3",
+      "landmark": null
+    },
+    {
+      "id": "chiswick-park",
+      "name": "Chiswick Park",
+      "aliases": [],
+      "lat": 51.494627,
+      "lon": -0.267972,
+      "zone": "3",
+      "landmark": null
+    },
+    {
+      "id": "acton-town",
+      "name": "Acton Town",
+      "aliases": [],
+      "lat": 51.503057,
+      "lon": -0.280462,
+      "zone": "3",
+      "landmark": null
+    },
+    {
+      "id": "ealing-common",
+      "name": "Ealing Common",
+      "aliases": [],
+      "lat": 51.51014,
+      "lon": -0.288265,
+      "zone": "3",
+      "landmark": null
+    },
+    {
+      "id": "ealing-broadway",
+      "name": "Ealing Broadway",
+      "aliases": [],
+      "lat": 51.515017,
+      "lon": -0.301457,
+      "zone": "3",
+      "landmark": null
+    }
+  ]
+}

@@ -1,0 +1,286 @@
+{
+  "id": "hammersmith-city",
+  "city": "london",
+  "name": "Hammersmith & City line",
+  "displayName": "Hammersmith & City Line",
+  "color": "#F3A9BB",
+  "textColor": "#113B92",
+  "opened": 1863,
+  "stationCount": 29,
+  "isCircular": false,
+  "notes": "세계에서 가장 오래된 지하 구간(1863)을 물려받은 노선.",
+  "stations": [
+    {
+      "id": "barking",
+      "name": "Barking",
+      "aliases": [],
+      "lat": 51.539321,
+      "lon": 0.081053,
+      "zone": "4",
+      "landmark": null
+    },
+    {
+      "id": "east-ham",
+      "name": "East Ham",
+      "aliases": [],
+      "lat": 51.538948,
+      "lon": 0.051186,
+      "zone": "3+4",
+      "landmark": null
+    },
+    {
+      "id": "upton-park",
+      "name": "Upton Park",
+      "aliases": [],
+      "lat": 51.53534,
+      "lon": 0.035263,
+      "zone": "3",
+      "landmark": null
+    },
+    {
+      "id": "plaistow",
+      "name": "Plaistow",
+      "aliases": [],
+      "lat": 51.531341,
+      "lon": 0.017451,
+      "zone": "3",
+      "landmark": null
+    },
+    {
+      "id": "west-ham",
+      "name": "West Ham",
+      "aliases": [],
+      "lat": 51.528136,
+      "lon": 0.005055,
+      "zone": "2/3",
+      "landmark": null
+    },
+    {
+      "id": "bromley-by-bow",
+      "name": "Bromley-by-Bow",
+      "aliases": [],
+      "lat": 51.524839,
+      "lon": -0.011538,
+      "zone": "2/3",
+      "landmark": null
+    },
+    {
+      "id": "bow-road",
+      "name": "Bow Road",
+      "aliases": [],
+      "lat": 51.52694,
+      "lon": -0.025128,
+      "zone": "2",
+      "landmark": null
+    },
+    {
+      "id": "mile-end",
+      "name": "Mile End",
+      "aliases": [],
+      "lat": 51.525122,
+      "lon": -0.03364,
+      "zone": "2",
+      "landmark": null
+    },
+    {
+      "id": "stepney-green",
+      "name": "Stepney Green",
+      "aliases": [],
+      "lat": 51.521858,
+      "lon": -0.046596,
+      "zone": "2",
+      "landmark": null
+    },
+    {
+      "id": "whitechapel",
+      "name": "Whitechapel",
+      "aliases": [],
+      "lat": 51.519518,
+      "lon": -0.059971,
+      "zone": "2",
+      "landmark": null
+    },
+    {
+      "id": "aldgate-east",
+      "name": "Aldgate East",
+      "aliases": [],
+      "lat": 51.515037,
+      "lon": -0.072384,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "liverpool-street",
+      "name": "Liverpool Street",
+      "aliases": [],
+      "lat": 51.517372,
+      "lon": -0.083182,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "moorgate",
+      "name": "Moorgate",
+      "aliases": [],
+      "lat": 51.518176,
+      "lon": -0.088322,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "barbican",
+      "name": "Barbican",
+      "aliases": [],
+      "lat": 51.520275,
+      "lon": -0.097993,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "farringdon",
+      "name": "Farringdon",
+      "aliases": [],
+      "lat": 51.520252,
+      "lon": -0.104913,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "kings-cross-st-pancras",
+      "name": "King's Cross St Pancras",
+      "aliases": [
+        "kings cross",
+        "kx",
+        "kings x",
+        "st pancras"
+      ],
+      "lat": 51.530663,
+      "lon": -0.123194,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "euston-square",
+      "name": "Euston Square",
+      "aliases": [],
+      "lat": 51.525604,
+      "lon": -0.135829,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "great-portland-street",
+      "name": "Great Portland Street",
+      "aliases": [],
+      "lat": 51.52384,
+      "lon": -0.144262,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "baker-street",
+      "name": "Baker Street",
+      "aliases": [],
+      "lat": 51.522883,
+      "lon": -0.15713,
+      "zone": "1",
+      "landmark": {
+        "id": "baker-street-221b",
+        "title": "221B Baker Street",
+        "blurb": "Sherlock Holmes' fictional address, now a museum.",
+        "art": "/art/landmarks/baker-street-221b.png",
+        "priority": 3
+      }
+    },
+    {
+      "id": "edgware-road",
+      "name": "Edgware Road",
+      "aliases": [],
+      "lat": 51.519858,
+      "lon": -0.167832,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "paddington-underground",
+      "name": "Paddington-Underground",
+      "aliases": [],
+      "lat": 51.518187,
+      "lon": -0.178306,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "royal-oak",
+      "name": "Royal Oak",
+      "aliases": [],
+      "lat": 51.519113,
+      "lon": -0.188748,
+      "zone": "2",
+      "landmark": null
+    },
+    {
+      "id": "westbourne-park",
+      "name": "Westbourne Park",
+      "aliases": [],
+      "lat": 51.52111,
+      "lon": -0.201065,
+      "zone": "2",
+      "landmark": null
+    },
+    {
+      "id": "ladbroke-grove",
+      "name": "Ladbroke Grove",
+      "aliases": [],
+      "lat": 51.517449,
+      "lon": -0.210391,
+      "zone": "2",
+      "landmark": null
+    },
+    {
+      "id": "latimer-road",
+      "name": "Latimer Road",
+      "aliases": [],
+      "lat": 51.513389,
+      "lon": -0.217799,
+      "zone": "2",
+      "landmark": null
+    },
+    {
+      "id": "wood-lane",
+      "name": "Wood Lane",
+      "aliases": [],
+      "lat": 51.509669,
+      "lon": -0.22453,
+      "zone": "2",
+      "landmark": null
+    },
+    {
+      "id": "shepherds-bush-market",
+      "name": "Shepherd's Bush Market",
+      "aliases": [],
+      "lat": 51.505579,
+      "lon": -0.226375,
+      "zone": "2",
+      "landmark": null
+    },
+    {
+      "id": "goldhawk-road",
+      "name": "Goldhawk Road",
+      "aliases": [],
+      "lat": 51.502005,
+      "lon": -0.226715,
+      "zone": "2",
+      "landmark": null
+    },
+    {
+      "id": "hammersmith",
+      "name": "Hammersmith",
+      "aliases": [],
+      "lat": 51.49339,
+      "lon": -0.22503,
+      "zone": "2",
+      "landmark": null
+    }
+  ]
+}

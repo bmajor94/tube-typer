@@ -1,0 +1,171 @@
+{
+  "id": "victoria",
+  "city": "london",
+  "name": "Victoria line",
+  "displayName": "Victoria Line",
+  "color": "#0098D4",
+  "textColor": "#FFFFFF",
+  "opened": 1968,
+  "stationCount": 16,
+  "isCircular": false,
+  "notes": "16개역. 전 구간 지하이고 전 역이 환승역이다. 가장 짧아서 첫 판으로 좋다.",
+  "stations": [
+    {
+      "id": "walthamstow-central",
+      "name": "Walthamstow Central",
+      "aliases": [],
+      "lat": 51.582965,
+      "lon": -0.019885,
+      "zone": "3",
+      "landmark": null
+    },
+    {
+      "id": "blackhorse-road",
+      "name": "Blackhorse Road",
+      "aliases": [],
+      "lat": 51.586919,
+      "lon": -0.04115,
+      "zone": "3",
+      "landmark": null
+    },
+    {
+      "id": "tottenham-hale",
+      "name": "Tottenham Hale",
+      "aliases": [],
+      "lat": 51.588108,
+      "lon": -0.060241,
+      "zone": "3",
+      "landmark": null
+    },
+    {
+      "id": "seven-sisters",
+      "name": "Seven Sisters",
+      "aliases": [],
+      "lat": 51.58333,
+      "lon": -0.072584,
+      "zone": "3",
+      "landmark": null
+    },
+    {
+      "id": "finsbury-park",
+      "name": "Finsbury Park",
+      "aliases": [],
+      "lat": 51.564158,
+      "lon": -0.106825,
+      "zone": "2",
+      "landmark": null
+    },
+    {
+      "id": "highbury-islington",
+      "name": "Highbury & Islington",
+      "aliases": [],
+      "lat": 51.54635,
+      "lon": -0.103324,
+      "zone": "2",
+      "landmark": null
+    },
+    {
+      "id": "kings-cross-st-pancras",
+      "name": "King's Cross St Pancras",
+      "aliases": [
+        "kings cross",
+        "kx",
+        "kings x",
+        "st pancras"
+      ],
+      "lat": 51.530663,
+      "lon": -0.123194,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "euston",
+      "name": "Euston",
+      "aliases": [],
+      "lat": 51.527999,
+      "lon": -0.133785,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "warren-street",
+      "name": "Warren Street",
+      "aliases": [],
+      "lat": 51.524951,
+      "lon": -0.138321,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "oxford-circus",
+      "name": "Oxford Circus",
+      "aliases": [],
+      "lat": 51.515224,
+      "lon": -0.141903,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "green-park",
+      "name": "Green Park",
+      "aliases": [],
+      "lat": 51.506947,
+      "lon": -0.142787,
+      "zone": "1",
+      "landmark": {
+        "id": "buckingham-palace",
+        "title": "Buckingham Palace",
+        "blurb": "A short walk south through the park.",
+        "art": "/art/landmarks/buckingham-palace.png",
+        "priority": 2
+      }
+    },
+    {
+      "id": "victoria",
+      "name": "Victoria",
+      "aliases": [
+        "london victoria"
+      ],
+      "lat": 51.496359,
+      "lon": -0.143102,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "pimlico",
+      "name": "Pimlico",
+      "aliases": [],
+      "lat": 51.489097,
+      "lon": -0.133761,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "vauxhall",
+      "name": "Vauxhall",
+      "aliases": [],
+      "lat": 51.485743,
+      "lon": -0.124204,
+      "zone": "1+2",
+      "landmark": null
+    },
+    {
+      "id": "stockwell",
+      "name": "Stockwell",
+      "aliases": [],
+      "lat": 51.472184,
+      "lon": -0.122644,
+      "zone": "2",
+      "landmark": null
+    },
+    {
+      "id": "brixton",
+      "name": "Brixton",
+      "aliases": [],
+      "lat": 51.462618,
+      "lon": -0.114888,
+      "zone": "2",
+      "landmark": null
+    }
+  ]
+}

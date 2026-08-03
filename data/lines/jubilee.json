@@ -1,0 +1,329 @@
+{
+  "id": "jubilee",
+  "city": "london",
+  "name": "Jubilee line",
+  "displayName": "Jubilee Line",
+  "color": "#A0A5A9",
+  "textColor": "#FFFFFF",
+  "opened": 1979,
+  "stationCount": 27,
+  "isCircular": false,
+  "notes": "MVP 대상 노선. 27개역으로 길이가 적당하고 랜드마크 밀도가 런던에서 가장 높음. Westminster(빅벤), Waterloo(런던아이), London Bridge(샤드), North Greenwich(O2), Canary Wharf(원캐나다스퀘어), Wembley Park(웸블리) 모두 이 노선 위에 있음.",
+  "stations": [
+    {
+      "id": "stanmore",
+      "name": "Stanmore",
+      "aliases": [],
+      "lat": 51.619839,
+      "lon": -0.303266,
+      "zone": "5",
+      "landmark": null
+    },
+    {
+      "id": "canons-park",
+      "name": "Canons Park",
+      "aliases": [
+        "cannons park"
+      ],
+      "lat": 51.607701,
+      "lon": -0.294693,
+      "zone": "5",
+      "landmark": null
+    },
+    {
+      "id": "queensbury",
+      "name": "Queensbury",
+      "aliases": [],
+      "lat": 51.594188,
+      "lon": -0.286219,
+      "zone": "4",
+      "landmark": null
+    },
+    {
+      "id": "kingsbury",
+      "name": "Kingsbury",
+      "aliases": [],
+      "lat": 51.584845,
+      "lon": -0.27879,
+      "zone": "4",
+      "landmark": null
+    },
+    {
+      "id": "wembley-park",
+      "name": "Wembley Park",
+      "aliases": [
+        "wembley"
+      ],
+      "lat": 51.563198,
+      "lon": -0.279262,
+      "zone": "4",
+      "landmark": {
+        "id": "wembley-stadium",
+        "title": "Wembley Stadium",
+        "blurb": "The arch of the national stadium, visible across north-west London.",
+        "art": "/art/landmarks/wembley-stadium.png",
+        "priority": 1
+      }
+    },
+    {
+      "id": "neasden",
+      "name": "Neasden",
+      "aliases": [],
+      "lat": 51.553986,
+      "lon": -0.249837,
+      "zone": "3",
+      "landmark": null
+    },
+    {
+      "id": "dollis-hill",
+      "name": "Dollis Hill",
+      "aliases": [],
+      "lat": 51.551955,
+      "lon": -0.239068,
+      "zone": "3",
+      "landmark": null
+    },
+    {
+      "id": "willesden-green",
+      "name": "Willesden Green",
+      "aliases": [],
+      "lat": 51.549146,
+      "lon": -0.221537,
+      "zone": "2+3",
+      "landmark": null
+    },
+    {
+      "id": "kilburn",
+      "name": "Kilburn",
+      "aliases": [],
+      "lat": 51.547183,
+      "lon": -0.204248,
+      "zone": "2",
+      "landmark": null
+    },
+    {
+      "id": "west-hampstead",
+      "name": "West Hampstead",
+      "aliases": [],
+      "lat": 51.546638,
+      "lon": -0.191059,
+      "zone": "2",
+      "landmark": null
+    },
+    {
+      "id": "finchley-road",
+      "name": "Finchley Road",
+      "aliases": [],
+      "lat": 51.546825,
+      "lon": -0.179845,
+      "zone": "2",
+      "landmark": null
+    },
+    {
+      "id": "swiss-cottage",
+      "name": "Swiss Cottage",
+      "aliases": [],
+      "lat": 51.543681,
+      "lon": -0.174894,
+      "zone": "2",
+      "landmark": null
+    },
+    {
+      "id": "st-johns-wood",
+      "name": "St John's Wood",
+      "aliases": [],
+      "lat": 51.534521,
+      "lon": -0.173948,
+      "zone": "2",
+      "landmark": {
+        "id": "abbey-road",
+        "title": "Abbey Road Crossing",
+        "blurb": "The most photographed zebra crossing in the world.",
+        "art": "/art/landmarks/abbey-road.png",
+        "priority": 3
+      }
+    },
+    {
+      "id": "baker-street",
+      "name": "Baker Street",
+      "aliases": [],
+      "lat": 51.522883,
+      "lon": -0.15713,
+      "zone": "1",
+      "landmark": {
+        "id": "baker-street-221b",
+        "title": "221B Baker Street",
+        "blurb": "Sherlock Holmes' fictional address, now a museum.",
+        "art": "/art/landmarks/baker-street-221b.png",
+        "priority": 3
+      }
+    },
+    {
+      "id": "bond-street",
+      "name": "Bond Street",
+      "aliases": [],
+      "lat": 51.514304,
+      "lon": -0.149723,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "green-park",
+      "name": "Green Park",
+      "aliases": [],
+      "lat": 51.506947,
+      "lon": -0.142787,
+      "zone": "1",
+      "landmark": {
+        "id": "buckingham-palace",
+        "title": "Buckingham Palace",
+        "blurb": "A short walk south through the park.",
+        "art": "/art/landmarks/buckingham-palace.png",
+        "priority": 2
+      }
+    },
+    {
+      "id": "westminster",
+      "name": "Westminster",
+      "aliases": [],
+      "lat": 51.50132,
+      "lon": -0.124861,
+      "zone": "1",
+      "landmark": {
+        "id": "big-ben",
+        "title": "Elizabeth Tower (Big Ben)",
+        "blurb": "The exit stairs open directly beneath it.",
+        "art": "/art/landmarks/big-ben.png",
+        "priority": 1
+      }
+    },
+    {
+      "id": "waterloo",
+      "name": "Waterloo",
+      "aliases": [
+        "london waterloo"
+      ],
+      "lat": 51.503299,
+      "lon": -0.11478,
+      "zone": "1",
+      "landmark": {
+        "id": "london-eye",
+        "title": "London Eye",
+        "blurb": "135 metres over the South Bank.",
+        "art": "/art/landmarks/london-eye.png",
+        "priority": 1
+      }
+    },
+    {
+      "id": "southwark",
+      "name": "Southwark",
+      "aliases": [],
+      "lat": 51.50427,
+      "lon": -0.105331,
+      "zone": "1",
+      "landmark": {
+        "id": "tate-modern",
+        "title": "Tate Modern",
+        "blurb": "A power station turned gallery.",
+        "art": "/art/landmarks/tate-modern.png",
+        "priority": 3
+      }
+    },
+    {
+      "id": "london-bridge",
+      "name": "London Bridge",
+      "aliases": [],
+      "lat": 51.505721,
+      "lon": -0.088873,
+      "zone": "1",
+      "landmark": {
+        "id": "the-shard",
+        "title": "The Shard",
+        "blurb": "Western Europe's tallest building, straight above the station.",
+        "art": "/art/landmarks/the-shard.png",
+        "priority": 1
+      }
+    },
+    {
+      "id": "bermondsey",
+      "name": "Bermondsey",
+      "aliases": [],
+      "lat": 51.49775,
+      "lon": -0.063993,
+      "zone": "2",
+      "landmark": null
+    },
+    {
+      "id": "canada-water",
+      "name": "Canada Water",
+      "aliases": [],
+      "lat": 51.497931,
+      "lon": -0.049405,
+      "zone": "2",
+      "landmark": null
+    },
+    {
+      "id": "canary-wharf",
+      "name": "Canary Wharf",
+      "aliases": [],
+      "lat": 51.503488,
+      "lon": -0.018246,
+      "zone": "2",
+      "landmark": {
+        "id": "one-canada-square",
+        "title": "One Canada Square",
+        "blurb": "The pyramid-topped tower of the Docklands skyline.",
+        "art": "/art/landmarks/one-canada-square.png",
+        "priority": 1
+      }
+    },
+    {
+      "id": "north-greenwich",
+      "name": "North Greenwich",
+      "aliases": [],
+      "lat": 51.50047,
+      "lon": 0.004287,
+      "zone": "2/3",
+      "landmark": {
+        "id": "the-o2",
+        "title": "The O2",
+        "blurb": "The Millennium Dome and its twelve yellow masts.",
+        "art": "/art/landmarks/the-o2.png",
+        "priority": 1
+      }
+    },
+    {
+      "id": "canning-town",
+      "name": "Canning Town",
+      "aliases": [],
+      "lat": 51.513584,
+      "lon": 0.008322,
+      "zone": "2/3",
+      "landmark": null
+    },
+    {
+      "id": "west-ham",
+      "name": "West Ham",
+      "aliases": [],
+      "lat": 51.528136,
+      "lon": 0.005055,
+      "zone": "2/3",
+      "landmark": null
+    },
+    {
+      "id": "stratford",
+      "name": "Stratford",
+      "aliases": [],
+      "lat": 51.541806,
+      "lon": -0.003458,
+      "zone": "2/3",
+      "landmark": {
+        "id": "arcelormittal-orbit",
+        "title": "ArcelorMittal Orbit",
+        "blurb": "The red spiral of the Olympic Park.",
+        "art": "/art/landmarks/arcelormittal-orbit.png",
+        "priority": 2
+      }
+    }
+  ]
+}

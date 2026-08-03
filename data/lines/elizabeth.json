@@ -1,0 +1,274 @@
+{
+  "id": "elizabeth",
+  "city": "london",
+  "name": "Elizabeth line",
+  "displayName": "Elizabeth Line",
+  "color": "#6950A1",
+  "textColor": "#FFFFFF",
+  "opened": 2022,
+  "stationCount": 27,
+  "isCircular": false,
+  "maxGapKm": 8,
+  "notes": "지하철이 아니라 광역철도라 역간 거리가 길다. 그래서 완주 시간이 짧고 리듬이 빠르다.",
+  "stations": [
+    {
+      "id": "heathrow-terminal-5",
+      "name": "Heathrow Terminal 5",
+      "aliases": [
+        "heathrow t5"
+      ],
+      "lat": 51.470053,
+      "lon": -0.490589,
+      "zone": "6",
+      "landmark": null
+    },
+    {
+      "id": "heathrow-terminals-2-3",
+      "name": "Heathrow Terminals 2 & 3",
+      "aliases": [
+        "heathrow t2 t3",
+        "heathrow terminal 2",
+        "heathrow terminal 3"
+      ],
+      "lat": 51.471987,
+      "lon": -0.454788,
+      "zone": "6",
+      "landmark": null
+    },
+    {
+      "id": "hayes-harlington",
+      "name": "Hayes & Harlington",
+      "aliases": [],
+      "lat": 51.503096,
+      "lon": -0.420683,
+      "zone": "5",
+      "landmark": null
+    },
+    {
+      "id": "southall",
+      "name": "Southall",
+      "aliases": [],
+      "lat": 51.505957,
+      "lon": -0.37861,
+      "zone": "4",
+      "landmark": null
+    },
+    {
+      "id": "hanwell",
+      "name": "Hanwell",
+      "aliases": [],
+      "lat": 51.511835,
+      "lon": -0.338583,
+      "zone": "4",
+      "landmark": null
+    },
+    {
+      "id": "west-ealing",
+      "name": "West Ealing",
+      "aliases": [],
+      "lat": 51.513506,
+      "lon": -0.320133,
+      "zone": "3",
+      "landmark": null
+    },
+    {
+      "id": "ealing-broadway",
+      "name": "Ealing Broadway",
+      "aliases": [],
+      "lat": 51.514841,
+      "lon": -0.301752,
+      "zone": "3",
+      "landmark": null
+    },
+    {
+      "id": "acton-main-line",
+      "name": "Acton Main Line",
+      "aliases": [],
+      "lat": 51.51718,
+      "lon": -0.266756,
+      "zone": "3",
+      "landmark": null
+    },
+    {
+      "id": "paddington",
+      "name": "Paddington",
+      "aliases": [
+        "london paddington"
+      ],
+      "lat": 51.516449,
+      "lon": -0.177107,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "bond-street",
+      "name": "Bond Street",
+      "aliases": [],
+      "lat": 51.51339,
+      "lon": -0.149371,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "tottenham-court-road",
+      "name": "Tottenham Court Road",
+      "aliases": [
+        "tcr"
+      ],
+      "lat": 51.515698,
+      "lon": -0.13044,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "farringdon",
+      "name": "Farringdon",
+      "aliases": [],
+      "lat": 51.520189,
+      "lon": -0.104915,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "liverpool-street",
+      "name": "Liverpool Street",
+      "aliases": [],
+      "lat": 51.518381,
+      "lon": -0.081092,
+      "zone": "1",
+      "landmark": null
+    },
+    {
+      "id": "whitechapel",
+      "name": "Whitechapel",
+      "aliases": [],
+      "lat": 51.51943,
+      "lon": -0.060191,
+      "zone": "2",
+      "landmark": null
+    },
+    {
+      "id": "stratford",
+      "name": "Stratford",
+      "aliases": [],
+      "lat": 51.541895,
+      "lon": -0.003397,
+      "zone": "2/3",
+      "landmark": {
+        "id": "arcelormittal-orbit",
+        "title": "ArcelorMittal Orbit",
+        "blurb": "The red spiral of the Olympic Park.",
+        "art": "/art/landmarks/arcelormittal-orbit.png",
+        "priority": 2
+      }
+    },
+    {
+      "id": "maryland",
+      "name": "Maryland",
+      "aliases": [],
+      "lat": 51.546081,
+      "lon": 0.005815,
+      "zone": "3",
+      "landmark": null
+    },
+    {
+      "id": "forest-gate",
+      "name": "Forest Gate",
+      "aliases": [],
+      "lat": 51.549432,
+      "lon": 0.024353,
+      "zone": "3",
+      "landmark": null
+    },
+    {
+      "id": "manor-park",
+      "name": "Manor Park",
+      "aliases": [],
+      "lat": 51.552477,
+      "lon": 0.046342,
+      "zone": "3+4",
+      "landmark": null
+    },
+    {
+      "id": "ilford",
+      "name": "Ilford",
+      "aliases": [],
+      "lat": 51.559118,
+      "lon": 0.06968,
+      "zone": "4",
+      "landmark": null
+    },
+    {
+      "id": "seven-kings",
+      "name": "Seven Kings",
+      "aliases": [],
+      "lat": 51.564026,
+      "lon": 0.0971,
+      "zone": "4",
+      "landmark": null
+    },
+    {
+      "id": "goodmayes",
+      "name": "Goodmayes",
+      "aliases": [],
+      "lat": 51.565579,
+      "lon": 0.110807,
+      "zone": "4",
+      "landmark": null
+    },
+    {
+      "id": "chadwell-heath",
+      "name": "Chadwell Heath",
+      "aliases": [],
+      "lat": 51.568039,
+      "lon": 0.128958,
+      "zone": "5",
+      "landmark": null
+    },
+    {
+      "id": "romford",
+      "name": "Romford",
+      "aliases": [],
+      "lat": 51.574829,
+      "lon": 0.183237,
+      "zone": "6",
+      "landmark": null
+    },
+    {
+      "id": "gidea-park",
+      "name": "Gidea Park",
+      "aliases": [],
+      "lat": 51.581904,
+      "lon": 0.205964,
+      "zone": "6",
+      "landmark": null
+    },
+    {
+      "id": "harold-wood",
+      "name": "Harold Wood",
+      "aliases": [],
+      "lat": 51.592766,
+      "lon": 0.233129,
+      "zone": "6",
+      "landmark": null
+    },
+    {
+      "id": "brentwood",
+      "name": "Brentwood",
+      "aliases": [],
+      "lat": 51.613605,
+      "lon": 0.299586,
+      "zone": "9",
+      "landmark": null
+    },
+    {
+      "id": "shenfield",
+      "name": "Shenfield",
+      "aliases": [],
+      "lat": 51.630877,
+      "lon": 0.329851,
+      "zone": "",
+      "landmark": null
+    }
+  ]
+}
