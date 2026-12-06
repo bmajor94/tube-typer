@@ -29,6 +29,8 @@ const EN: Dict = {
   "select.circular": "Loop",
   "select.opened": "Opened {year}",
   "select.footer": "Station order and coordinates from Transport for London. Not affiliated with TfL.",
+  "select.pb": "PB {wpm} WPM · {time}",
+  "select.mastery": "{done}/{total} lines completed",
 
   "start.eyebrow": "Tube Typer",
   "start.summary": "{stations} stations · {landmarks} landmarks",
@@ -50,6 +52,14 @@ const EN: Dict = {
   "hud.wpm": "WPM",
   "hud.accuracy": "Acc",
   "hud.stop": "Stop",
+  "hud.streak": "{count} clean",
+
+  "daily.title": "Daily Ride",
+  "daily.sub": "{from} → {to} · {stops} stops",
+  "daily.done": "Done today",
+  "daily.badge": "DAILY",
+
+  "key.escape": "Esc to restart",
 
   "bar.previous": "Previous",
   "bar.nowTyping": "Now typing",
@@ -74,6 +84,10 @@ const EN: Dict = {
     "I rode the whole {line} in {time} — {wpm} WPM, {accuracy}% accuracy. #TubeTyper",
   "result.share.segment":
     "I rode the {line} from {from} to {to} in {time} — {wpm} WPM, {accuracy}% accuracy. #TubeTyper",
+  "result.share.daily":
+    "Daily Ride {date} — {line} in {time}, {wpm} WPM, {accuracy}% accuracy. #TubeTyper",
+  "result.pb": "NEW PB!",
+  "result.streak": "Best clean streak",
 
   "sound.title": "Sound",
   "sound.on": "on",
@@ -101,6 +115,8 @@ const KO: Dict = {
   "select.circular": "순환",
   "select.opened": "{year}년 개통",
   "select.footer": "역 순서와 좌표 출처는 Transport for London. TfL 과 무관한 팬 프로젝트입니다.",
+  "select.pb": "PB {wpm} WPM · {time}",
+  "select.mastery": "{total}개 노선 중 {done}개 완주",
 
   "start.eyebrow": "Tube Typer",
   "start.summary": "{stations}개 역 · 랜드마크 {landmarks}개",
@@ -122,6 +138,14 @@ const KO: Dict = {
   "hud.wpm": "타수",
   "hud.accuracy": "정확도",
   "hud.stop": "역",
+  "hud.streak": "{count}연속 무오타",
+
+  "daily.title": "오늘의 노선",
+  "daily.sub": "{from} → {to} · {stops}개 역",
+  "daily.done": "오늘 완료",
+  "daily.badge": "DAILY",
+
+  "key.escape": "Esc 로 재시작",
 
   "bar.previous": "이전 역",
   "bar.nowTyping": "이번 역",
@@ -145,6 +169,10 @@ const KO: Dict = {
   "result.share": "{line} 완주 — {time}, {wpm} WPM, 정확도 {accuracy}% #TubeTyper",
   "result.share.segment":
     "{line} {from} → {to} 구간 완주 — {time}, {wpm} WPM, 정확도 {accuracy}% #TubeTyper",
+  "result.share.daily":
+    "오늘의 노선 {date} — {line} {time}, {wpm} WPM, 정확도 {accuracy}% #TubeTyper",
+  "result.pb": "신기록!",
+  "result.streak": "최고 무오타 연속",
 
   "sound.title": "사운드",
   "sound.on": "켜짐",

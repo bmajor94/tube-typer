@@ -98,3 +98,54 @@ describe("완주까지의 흐름", () => {
     expect(useGame.getState().records).toHaveLength(before);
   });
 });
+
+describe("무오타 연속 스트릭", () => {
+  beforeEach(() => {
+    useGame.getState().reset();
+  });
+
+  it("오타 없이 통과하면 streak 가 늘어난다", () => {
+    useGame.getState().start(victoria, "journey");
+    useGame.getState().advance();
+    runFrames();
+    useGame.getState().advance();
+    runFrames();
+    expect(useGame.getState().streak).toBe(2);
+    expect(useGame.getState().bestStreak).toBe(2);
+  });
+
+  it("오타가 있던 역은 streak 를 0 으로 되돌린다", () => {
+    useGame.getState().start(victoria, "journey");
+    useGame.getState().advance();
+    runFrames();
+    useGame.getState().registerKey(false, 1);
+    useGame.getState().advance();
+    runFrames();
+    expect(useGame.getState().streak).toBe(0);
+    expect(useGame.getState().bestStreak).toBe(1);
+  });
+
+  it("bestStreak 는 streak 가 끊겨도 유지된다", () => {
+    useGame.getState().start(victoria, "journey");
+    useGame.getState().advance();
+    runFrames();
+    useGame.getState().advance();
+    runFrames();
+    useGame.getState().registerKey(false, 1);
+    useGame.getState().advance();
+    runFrames();
+    expect(useGame.getState().streak).toBe(0);
+    expect(useGame.getState().bestStreak).toBe(2);
+  });
+
+  it("start() 가 streak·bestStreak 를 초기화한다", () => {
+    useGame.getState().start(victoria, "journey");
+    useGame.getState().advance();
+    runFrames();
+    expect(useGame.getState().streak).toBe(1);
+
+    useGame.getState().start(victoria, "journey");
+    expect(useGame.getState().streak).toBe(0);
+    expect(useGame.getState().bestStreak).toBe(0);
+  });
+});

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { Suspense } from "react";
 import Game from "@/components/Game";
 import LineFacts from "@/components/LineFacts";
 import { getLine, getLineIds } from "@/lib/lines";
@@ -62,7 +63,11 @@ export default async function LinePage({ params }: Props) {
 
   return (
     <>
-      <Game line={line} />
+      {/* Game 이 useSearchParams() 로 Daily Ride 링크(?daily=&from=&to=)를 읽는다 —
+          이 페이지는 generateStaticParams 로 정적 생성되므로 Suspense 경계가 필요하다 */}
+      <Suspense>
+        <Game line={line} />
+      </Suspense>
       <LineFacts line={line} />
     </>
   );

@@ -1,99 +1,99 @@
 # Tube Typer
 
-런던 지하철 노선을 역 이름 순서대로 타이핑하며 완주하는 웹 게임.
-타이핑할 때마다 열차가 전진하고, 창밖으로 랜드마크가 지나갑니다.
+Type every station on a London Underground line, in order, and ride it end to end — with vector landmarks sliding past the window as you go.
 
----
+> 🇰🇷 한국어로 시작하려면 [docs/CLAUDE_START.ko.md](docs/CLAUDE_START.ko.md)를 보세요.
 
-## 🚀 Claude Code에서 시작하기
+<!-- screenshot/gif goes here -->
 
-### 1. 터미널에서 이 폴더를 열고 Claude Code 실행
+## Why this exists
+
+Korea already has this exact format — type the stations in order, watch the train move — proven out at huge scale (metrotyping.kr, K지하철). London has plenty of tube quizzes (Metro Memory, Metroguessr, Tubedoku), but none of them are "type the line in order." Metro Memory alone pulled in 100k+ players testing the same audience from a different angle, so the demand is already validated — the "type it in order, ride it end to end" format just doesn't exist yet for London. Tube Typer is that.
+
+## Features
+
+- All 11 London Underground lines, 232 stations, sourced from the TfL Unified API
+- **Journey** mode (station names shown) and **Blind** mode (type from memory)
+- Segment picker — ride any stretch of a line, not just the whole thing
+- Vector landmark illustrations drawn on canvas, not static images
+- English and Korean UI
+- Daily Ride — a shared, deterministic daily challenge segment
+- Local personal bests and per-line mastery tracking (no account, no server)
+
+## Quick start
+
+Requires Node 20+.
 
 ```bash
-cd ~/Desktop/tube-typer
-claude
+npm install
+npm run dev
 ```
 
-### 2. 첫 프롬프트 — 그대로 복사해서 붙여넣으세요
+Open http://localhost:3000.
 
-```
-CLAUDE.md, docs/SPEC.md, docs/ROADMAP.md 를 먼저 읽어줘.
+## Scripts
 
-읽고 나서 ROADMAP의 Phase 0을 실행해줘:
-1. 이 디렉토리에 Next.js 프로젝트를 초기화 (TypeScript, Tailwind, App Router, ESLint)
-   — 기존 CLAUDE.md / docs / data / scripts / public 폴더는 절대 덮어쓰지 마
-2. zustand, vitest 설치
-3. lib/types.ts 에 Line / Station / Landmark 타입 정의
-   (data/lines/jubilee.json 구조에 정확히 맞춰서)
-4. lib/lines.ts 에 노선 데이터 로더 작성
-5. npm run dev 가 뜨고 Jubilee 데이터가 로드되는지 확인
-
-Phase 0 끝나면 멈추고 결과를 보고해줘. Phase 1은 내 확인 후에 시작할 거야.
-```
-
-### 3. Phase 0 확인되면 다음 프롬프트
-
-```
-이제 Phase 1을 시작하자. 단, 순서를 지켜줘.
-
-가장 먼저 lib/matcher.ts 를 작성해줘.
-docs/SPEC.md 3장(정답 판정)의 정규화 파이프라인과 별칭 규칙을 그대로 구현하고,
-lib/matcher.test.ts 에 3.5절의 테스트 케이스를 전부 작성해줘.
-정규화 함수는 scripts/validate.mjs 의 normalize() 와 동작이 동일해야 해.
-
-테스트가 전부 통과하기 전에는 다른 파일을 건드리지 마.
-```
-
-> 💡 **왜 이 순서인가:** 정답 판정이 부정확하면 게임 자체가 짜증나는 경험이 됩니다.
-> Canvas 그래픽보다 이게 먼저입니다.
-
----
-
-## 📁 구조
-
-| 경로 | 내용 |
+| Script | What it does |
 |---|---|
-| `CLAUDE.md` | Claude Code가 자동으로 읽는 프로젝트 컨텍스트 |
-| `docs/SPEC.md` | 제품 스펙 — 게임 메커닉, 정답 판정, 아트, 수익 모델, 유통 |
-| `docs/ROADMAP.md` | Phase 0~5 실행 계획 + 냉정한 체크포인트 |
-| `docs/ART_PROMPTS.md` | GPT 이미지 생성용 프롬프트 시트 (스타일 앵커 포함) |
-| `data/lines/jubilee.json` | Jubilee line 27개역 · 랜드마크 11개 매핑 |
-| `scripts/validate.mjs` | 노선 데이터 검증기 |
-| `public/art/landmarks/` | 생성한 랜드마크 PNG 저장 위치 |
+| `npm run dev` | Start the dev server |
+| `npm run build` | Production build |
+| `npm start` | Run the production build |
+| `npm test` | Run the test suite (vitest) |
+| `npm run lint` | Lint with eslint |
+| `npm run validate` | Validate `data/lines/*.json` (duplicate IDs, normalization collisions, missing aliases) |
+| `node scripts/fetch-lines.mjs` | Regenerate line data from the TfL API |
 
----
+## Project layout
 
-## 🎨 아트 작업 (Claude Code와 병렬로 진행 가능)
+```
+tube-typer/
+├── data/lines/*.json      # 11 lines, 232 stations — generated, don't hand-edit
+├── lib/
+│   ├── matcher.ts          # answer matching — the heart of the game
+│   ├── motion.ts           # train physics
+│   ├── geo.ts              # progress → lat/lon
+│   ├── store.ts            # game state (zustand)
+│   ├── records.ts          # local personal bests
+│   ├── daily.ts            # deterministic daily challenge
+│   └── render/             # map, tiles, and landmark canvas renderer
+├── app/
+│   ├── page.tsx            # line picker
+│   ├── london/[line]/      # play + SEO landing page
+│   └── share/[line]/[stats]/  # shareable result page + OG image
+├── components/             # Game, MapView, TypingInput, Hud, ResultScreen, …
+└── scripts/
+    ├── fetch-lines.mjs     # generates data/lines/*.json from the TfL Unified API
+    ├── lines.config.mjs    # which stations/landmarks to include per line
+    └── validate.mjs        # data validator
+```
 
-`docs/ART_PROMPTS.md` 를 열고:
+## Data & attribution
 
-1. **Big Ben 하나만** 스타일 앵커 프롬프트로 먼저 생성 — 마음에 들 때까지 반복
-2. 확정된 이미지를 레퍼런스로 첨부해서 나머지 5개 생성
-3. `public/art/landmarks/` 에 지정된 파일명으로 저장
+Station order and coordinates come from the **TfL Unified API** — it's the only source that returns sequence and coordinates in one response, which matters on branching lines where inferring order from adjacency (e.g. from Wikidata) goes wrong.
 
-Phase 1 목표는 **6개**입니다. 27개 다 채우려 하지 마세요.
+**Don't hand-edit `data/lines/*.json`.** Change `scripts/lines.config.mjs`, then run:
 
----
+```bash
+node scripts/fetch-lines.mjs
+node scripts/validate.mjs
+npm test
+```
 
-## ✅ 데이터 검증
+Map tiles are CARTO/OpenStreetMap — the attribution in `MapView` must stay. Tube Typer is not affiliated with Transport for London.
 
-노선 JSON을 수정했다면 반드시:
+## Contributing
+
+Before opening a PR:
 
 ```bash
 node scripts/validate.mjs
+npm test
 ```
 
-역 id 중복, 정규화 충돌(서로 다른 두 역이 같은 입력으로 매칭되는 치명적 버그),
-누락된 별칭을 잡아줍니다.
+If you touch `lib/matcher.ts` (the answer-matching logic — handling apostrophes, ampersands, abbreviations in station names), add test cases to `lib/matcher.test.ts` for whatever you changed.
 
----
+## License
 
-## 🎯 왜 이걸 하는가 (한 문단)
+MIT, see [LICENSE](LICENSE) — code only. TfL data and CARTO/OpenStreetMap tiles keep their own terms.
 
-한국에서 이 포맷은 이미 검증됐고(metrotyping.kr, K지하철), 런던에서는
-Metro Memory가 바이럴로 10만+ 플레이어를 모아 **소재 수요까지 검증됐습니다.**
-그런데 런던에 "순서대로 타이핑하며 완주" 포맷은 **아직 없습니다.**
-경쟁작은 전부 정적인 퀴즈 UI입니다. 우리는 주행감과 랜드마크 그래픽을 팝니다.
-
-**단, K지하철은 이미 4개국 11개 도시를 커버 중이고 런던 추가는 그들에게 며칠짜리입니다.
-속도가 곧 방어력입니다.**
+Not affiliated with Transport for London.

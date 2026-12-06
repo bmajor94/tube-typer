@@ -1,12 +1,13 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { useRouter } from "next/navigation";
+import { useRouter, useSearchParams } from "next/navigation";
 import MapView from "./MapView";
 import Hud from "./Hud";
 import ResultScreen from "./ResultScreen";
 import StartScreen from "./StartScreen";
 import { sliceLine } from "@/lib/segment";
+import { todayUTC } from "@/lib/daily";
 import StationBar from "./StationBar";
 import TuningPanel from "./TuningPanel";
 import TypingInput from "./TypingInput";
@@ -24,6 +25,7 @@ export default function Game({ line }: { line: Line }) {
   const flash = useGame((s) => s.flash);
   const start = useGame((s) => s.start);
   const router = useRouter();
+  const searchParams = useSearchParams();
 
   const [palette, setPalette] = useState<PaletteId>("day");
   /**
@@ -36,6 +38,34 @@ export default function Game({ line }: { line: Line }) {
     from: 0,
     to: line.stations.length - 1,
   });
+  /** Daily Ride 로 들어왔으면 그 날짜. 결과 화면·HUD·saveRun 이 이 값으로 배지를 단다 */
+  const [dailyDate, setDailyDate] = useState<string | undefined>(undefined);
+
+  // Daily Ride 링크(?daily=&from=&to=)로 들어왔으면 시작 화면을 건너뛰고 바로 탄다.
+  // 날짜가 오늘이 아니거나 인덱스가 이 노선 범위를 벗어나면 조용히 평소 시작 화면으로.
+  useEffect(() => {
+    const applyDailyLink = () => {
+      const daily = searchParams.get("daily");
+      const fromRaw = searchParams.get("from");
+      const toRaw = searchParams.get("to");
+      if (!daily || fromRaw === null || toRaw === null) return;
+      if (daily !== todayUTC()) return;
+
+      const from = Number(fromRaw);
+      const to = Number(toRaw);
+      const last = line.stations.length - 1;
+      if (!Number.isInteger(from) || !Number.isInteger(to)) return;
+      if (from < 0 || from > last || to < 0 || to > last) return;
+
+      const segment = sliceLine(line, from, to);
+      setRoute(segment);
+      setPick({ from, to });
+      setDailyDate(daily);
+      start(segment, "journey");
+    };
+    applyDailyLink();
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- 마운트 시 한 번만: 링크로 들어온 순간만 자동 시작한다
+  }, []);
 
   // 도착 플래시는 잠깐만 띄운다 — 오래 두면 다음 역 입력을 가린다
   useEffect(() => {
@@ -49,6 +79,20 @@ export default function Game({ line }: { line: Line }) {
     const mq = window.matchMedia("(prefers-reduced-motion: reduce)");
     if (mq.matches) useTuning.getState().set("motionScale", 0.15);
   }, []);
+
+  // Esc 로 바로 재시작. playing/finished 에서만 동작하고, phase 는 리스너를 다시
+  // 묶지 않도록 getState() 로 읽는다 — route/mode 가 안 바뀌면 리스너도 그대로 유지된다.
+  useEffect(() => {
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key !== "Escape" || e.isComposing || e.metaKey || e.ctrlKey || e.altKey) return;
+      const phase = useGame.getState().phase;
+      if (phase !== "playing" && phase !== "finished") return;
+      e.preventDefault();
+      start(route, mode);
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, [route, mode, start]);
 
   const station = route.stations[index];
   const isLast = index >= route.stations.length - 1;
@@ -64,6 +108,7 @@ export default function Game({ line }: { line: Line }) {
             const segment = sliceLine(line, fromIndex, toIndex);
             setRoute(segment);
             setPick({ from: fromIndex, to: toIndex });
+            setDailyDate(undefined);
             start(segment, m);
           }}
         />
@@ -71,7 +116,7 @@ export default function Game({ line }: { line: Line }) {
 
       {phase !== "ready" && (
         <>
-          <Hud line={route} />
+          <Hud line={route} daily={dailyDate !== undefined} />
 
           {/* 도착한 역의 랜드마크 소개 — 이 게임에서 유일한 "읽을거리"다 */}
           {flash?.landmark && (
@@ -124,6 +169,7 @@ export default function Game({ line }: { line: Line }) {
         <ResultScreen
           line={route}
           pick={pick}
+          daily={dailyDate}
           onRestart={() => start(route, mode)}
           // 완주 뒤에는 같은 노선의 시작 화면이 아니라 노선 목록으로 보낸다 —
           // "한 번 더"는 옆 버튼에 있고, 여기서 원하는 건 다음 노선이다.

@@ -6,38 +6,69 @@
  * (자동 OG 이미지 생성은 Phase 2)
  */
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { accuracy, formatDuration, useGame, wpm } from "@/lib/store";
 import type { Line } from "@/lib/types";
 import { useT } from "@/lib/i18n";
 import { shareHref } from "@/lib/share";
+import { saveRun, type PBFlags } from "@/lib/records";
+
+const EMPTY_PB: PBFlags = { wpm: false, time: false, accuracy: false, any: false };
 
 export default function ResultScreen({
   line,
   pick,
+  daily,
   onRestart,
   onExit,
 }: {
   line: Line;
   /** 노선 원본 기준 구간 인덱스 — 공유 링크가 같은 구간을 되살리는 데 쓴다 */
   pick: { from: number; to: number };
+  /** Daily Ride 로 들어온 런이면 그 날짜 (YYYY-MM-DD) */
+  daily?: string;
   onRestart: () => void;
   onExit: () => void;
 }) {
-  const { startedAt, finishedAt, keystrokes, errors, records } = useGame();
+  const { startedAt, finishedAt, keystrokes, errors, records, bestStreak } = useGame();
   const t = useT();
   const [copied, setCopied] = useState(false);
+  const [pb, setPb] = useState<PBFlags>(EMPTY_PB);
   const elapsed = finishedAt - startedAt;
+  const runWpm = wpm(keystrokes, elapsed);
+  const runAccuracy = accuracy(keystrokes, errors);
+
+  // 이 화면은 완주 시점에만 마운트된다 — 렌더마다 바뀌는 값에 의존하지 않도록
+  // 빈 deps 로 딱 한 번만 저장한다.
+  useEffect(() => {
+    const persistRun = () => {
+      setPb(
+        saveRun({
+          lineId: line.id,
+          mode: useGame.getState().mode,
+          isFullLine: line.segment == null,
+          wpm: runWpm,
+          timeMs: elapsed,
+          accuracy: runAccuracy,
+          dailyDate: daily,
+        }),
+      );
+    };
+    persistRun();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
   const slowest = [...records].sort((a, b) => b.ms - a.ms).slice(0, 3);
   // 구간만 달렸으면 "완주"라고 쓰지 않는다 — 공유 문구가 부풀려지는 순간 신뢰가 깨진다
-  const shareText = t(line.segment ? "result.share.segment" : "result.share", {
+  const shareKey = daily ? "result.share.daily" : line.segment ? "result.share.segment" : "result.share";
+  const shareText = t(shareKey, {
     line: line.displayName,
     from: line.segment?.from ?? "",
     to: line.segment?.to ?? "",
+    date: daily ?? "",
     time: formatDuration(elapsed),
-    wpm: wpm(keystrokes, elapsed),
-    accuracy: accuracy(keystrokes, errors),
+    wpm: runWpm,
+    accuracy: runAccuracy,
   });
 
   /**
@@ -46,8 +77,8 @@ export default function ResultScreen({
    */
   const href = shareHref(line.id, {
     seconds: elapsed / 1000,
-    wpm: wpm(keystrokes, elapsed),
-    accuracy: accuracy(keystrokes, errors),
+    wpm: runWpm,
+    accuracy: runAccuracy,
     ...(line.segment ? { from: pick.from, to: pick.to } : {}),
   });
 
@@ -64,19 +95,36 @@ export default function ResultScreen({
         <div className="mb-1 text-xs uppercase tracking-[0.3em] opacity-60">
           {t("result.eyebrow")}
         </div>
-        <h2 className="text-2xl font-semibold" style={{ color: line.color }}>
-          {line.displayName}
-        </h2>
+        <div className="flex items-center gap-2">
+          <h2 className="text-2xl font-semibold" style={{ color: line.color }}>
+            {line.displayName}
+          </h2>
+          {daily && (
+            <span className="rounded bg-[var(--accent)]/15 px-1.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-[var(--accent)]">
+              {t("daily.badge")}
+            </span>
+          )}
+        </div>
         {line.segment && (
           <div className="mt-0.5 text-sm opacity-60">
             {line.segment.from} → {line.segment.to}
           </div>
         )}
 
+        {pb.any && (
+          <div className="mt-3 inline-block rounded-full bg-[var(--accent)] px-3 py-1 text-xs font-bold uppercase tracking-wider text-[var(--ink)]">
+            {t("result.pb")}
+          </div>
+        )}
+
         <div className="my-6 grid grid-cols-3 gap-3 text-center">
-          <Big label={t("result.time")} value={formatDuration(elapsed)} />
-          <Big label={t("result.wpm")} value={String(wpm(keystrokes, elapsed))} />
-          <Big label={t("result.accuracy")} value={`${accuracy(keystrokes, errors)}%`} />
+          <Big label={t("result.time")} value={formatDuration(elapsed)} pb={pb.time} />
+          <Big label={t("result.wpm")} value={String(runWpm)} pb={pb.wpm} />
+          <Big label={t("result.accuracy")} value={`${runAccuracy}%`} pb={pb.accuracy} />
+        </div>
+
+        <div className="mb-6 text-center text-xs opacity-60">
+          {t("result.streak")}: <span className="font-mono font-semibold">{bestStreak}</span>
         </div>
 
         {slowest.length > 0 && (
@@ -128,10 +176,13 @@ export default function ResultScreen({
   );
 }
 
-function Big({ label, value }: { label: string; value: string }) {
+function Big({ label, value, pb = false }: { label: string; value: string; pb?: boolean }) {
   return (
     <div>
-      <div className="font-mono text-3xl font-bold tabular-nums">{value}</div>
+      <div className="font-mono text-3xl font-bold tabular-nums">
+        {value}
+        {pb && <span className="ml-1 text-base text-[var(--accent)]">↑</span>}
+      </div>
       <div className="text-[10px] uppercase tracking-widest opacity-60">{label}</div>
     </div>
   );

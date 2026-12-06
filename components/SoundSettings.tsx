@@ -32,13 +32,17 @@ export default function SoundSettings() {
       if (!panelRef.current?.contains(e.target as Node)) setOpen(false);
     };
     const onKey = (e: KeyboardEvent) => {
-      if (e.key === "Escape") setOpen(false);
+      if (e.key !== "Escape") return;
+      // 캡처 단계에서 가로채서, Game 의 버블 단계 Esc(재시작) 리스너까지 가지 못하게 한다.
+      e.preventDefault();
+      e.stopPropagation();
+      setOpen(false);
     };
     window.addEventListener("mousedown", onDown);
-    window.addEventListener("keydown", onKey);
+    window.addEventListener("keydown", onKey, true);
     return () => {
       window.removeEventListener("mousedown", onDown);
-      window.removeEventListener("keydown", onKey);
+      window.removeEventListener("keydown", onKey, true);
     };
   }, [open]);
 

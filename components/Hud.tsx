@@ -16,17 +16,18 @@ interface Snapshot {
   elapsed: number;
   keystrokes: number;
   errors: number;
+  streak: number;
 }
 
-const EMPTY: Snapshot = { index: 0, elapsed: 0, keystrokes: 0, errors: 0 };
+const EMPTY: Snapshot = { index: 0, elapsed: 0, keystrokes: 0, errors: 0, streak: 0 };
 
-export default function Hud({ line }: { line: Line }) {
+export default function Hud({ line, daily = false }: { line: Line; daily?: boolean }) {
   const [snap, setSnap] = useState<Snapshot>(EMPTY);
   const t = useT();
 
   useEffect(() => {
     const sample = () => {
-      const { index, startedAt, finishedAt, keystrokes, errors, phase } =
+      const { index, startedAt, finishedAt, keystrokes, errors, streak, phase } =
         useGame.getState();
       const end = phase === "finished" ? finishedAt : performance.now();
       setSnap({
@@ -34,6 +35,7 @@ export default function Hud({ line }: { line: Line }) {
         elapsed: phase === "ready" ? 0 : end - startedAt,
         keystrokes,
         errors,
+        streak,
       });
     };
     sample();
@@ -57,6 +59,16 @@ export default function Hud({ line }: { line: Line }) {
           <span className="text-sm font-semibold uppercase tracking-[0.2em]">
             {line.displayName}
           </span>
+          {daily && (
+            <span className="rounded bg-[var(--accent)]/15 px-1.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-[var(--accent)]">
+              {t("daily.badge")}
+            </span>
+          )}
+          {snap.streak >= 3 && (
+            <span className="rounded bg-[var(--accent)]/15 px-1.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-[var(--accent)]">
+              🔥 {t("hud.streak", { count: snap.streak })}
+            </span>
+          )}
         </div>
 
         <div className="flex gap-5 font-mono text-sm tabular-nums sm:gap-8">

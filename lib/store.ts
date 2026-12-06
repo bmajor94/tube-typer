@@ -36,6 +36,10 @@ interface GameState {
   stationErrors: number;
   records: StationRecord[];
 
+  /** 오타 없이 연속으로 통과한 역 수 — 한 역이라도 틀리면 0 으로 돌아간다 */
+  streak: number;
+  bestStreak: number;
+
   /** 역 도착 순간 화면에 띄울 역 (0.9초 후 사라짐) */
   flash: Station | null;
 
@@ -69,6 +73,8 @@ export const useGame = create<GameState>((set, get) => ({
   errors: 0,
   stationErrors: 0,
   records: [],
+  streak: 0,
+  bestStreak: 0,
   flash: null,
   finishing: false,
   motion: new Motion(0),
@@ -90,6 +96,8 @@ export const useGame = create<GameState>((set, get) => ({
       errors: 0,
       stationErrors: 0,
       records: [],
+      streak: 0,
+      bestStreak: 0,
       flash: null,
       finishing: false,
     });
@@ -115,12 +123,17 @@ export const useGame = create<GameState>((set, get) => ({
       if (isLast) set({ phase: "finished", finishedAt: performance.now() });
     });
 
+    const clean = s.stationErrors === 0;
+    const streak = clean ? s.streak + 1 : 0;
+
     set({
       records: [...s.records, record],
       index: isLast ? s.index : s.index + 1,
       stationStartedAt: now,
       stationErrors: 0,
       finishing: isLast,
+      streak,
+      bestStreak: Math.max(s.bestStreak, streak),
     });
   },
 
