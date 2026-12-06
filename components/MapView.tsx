@@ -107,9 +107,9 @@ export default function MapView({ line, paletteId }: Props) {
   return (
     <div className="absolute inset-0">
       <canvas ref={canvasRef} className="block h-full w-full" />
-      {/* CARTO·OpenStreetMap 타일을 쓰는 이상 저작자 표시는 선택이 아니라 의무다 */}
+      {/* Esri·OpenStreetMap 타일 저작자 표시 */}
       <div className="pointer-events-none absolute bottom-1 right-2 text-[9px] text-[var(--ink)]/55 mix-blend-multiply">
-        © OpenStreetMap contributors © CARTO
+        Tiles © Esri — Esri, HERE, Garmin, © OpenStreetMap contributors
       </div>
     </div>
   );

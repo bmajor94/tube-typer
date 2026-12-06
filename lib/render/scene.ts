@@ -77,7 +77,7 @@ export class Scene {
     const zoom = t.zoom;
 
     // 정수 줌의 타일을 받아 소수 줌만큼 확대한다 — 줌 슬라이더가 부드럽게 먹는다
-    const tileZ = Math.max(0, Math.min(19, Math.round(zoom)));
+    const tileZ = Math.max(0, Math.min(16, Math.round(zoom)));
     const tileScale = Math.pow(2, zoom - tileZ);
 
     const cam = project(trainPos[0], trainPos[1], zoom);

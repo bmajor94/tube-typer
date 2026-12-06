@@ -8,13 +8,10 @@
 
 export type TileTheme = "light" | "dark";
 
-/** CARTO Basemaps. 무료지만 저작자 표시가 필수다 (MapAttribution 컴포넌트). */
-const SUBDOMAINS = ["a", "b", "c", "d"];
-
-function tileUrl(theme: TileTheme, z: number, x: number, y: number, retina: boolean): string {
-  const style = theme === "dark" ? "dark_all" : "light_all";
-  const s = SUBDOMAINS[(x + y) % SUBDOMAINS.length];
-  return `https://${s}.basemaps.cartocdn.com/${style}/${z}/${x}/${y}${retina ? "@2x" : ""}.png`;
+/** Esri World Light/Dark Gray Base. 키 불필요, 저작자 표시 필수 (MapView). */
+function tileUrl(theme: TileTheme, z: number, x: number, y: number): string {
+  const service = theme === "dark" ? "World_Dark_Gray_Base" : "World_Light_Gray_Base";
+  return `https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/${service}/MapServer/tile/${z}/${y}/${x}`;
 }
 
 interface Entry {
@@ -25,7 +22,6 @@ interface Entry {
 
 export class TileCache {
   private entries = new Map<string, Entry>();
-  private retina = typeof window !== "undefined" && (window.devicePixelRatio || 1) > 1.2;
 
   constructor(private onLoad: () => void) {}
 
@@ -53,7 +49,7 @@ export class TileCache {
       // 실패는 기록만 한다. 지우면 매 프레임 다시 받으러 가서 네트워크가 터진다.
       entry.failed = true;
     };
-    image.src = tileUrl(theme, z, wrappedX, y, this.retina);
+    image.src = tileUrl(theme, z, wrappedX, y);
 
     return null;
   }
