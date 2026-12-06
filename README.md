@@ -2,9 +2,9 @@
 
 Type every station on a London Underground line, in order, and ride it end to end — with vector landmarks sliding past the window as you go.
 
-> 🇰🇷 한국어로 시작하려면 [docs/CLAUDE_START.ko.md](docs/CLAUDE_START.ko.md)를 보세요.
+**Play live:** [tube-typer.vercel.app](https://tube-typer.vercel.app)
 
-<!-- screenshot/gif goes here -->
+> 🇰🇷 한국어 시작 가이드는 [docs/CLAUDE_START.ko.md](docs/CLAUDE_START.ko.md)를 보세요.
 
 ## Why this exists
 
